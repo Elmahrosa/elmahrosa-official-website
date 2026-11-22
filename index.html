@@ -3,276 +3,1167 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Elmahrosa International — Sovereign AI Infrastructure · Built in Alexandria</title>
-  <meta name="description" content="Elmahrosa International builds enterprise-grade AI security and intelligence systems on the TEOS stack. Founded Alexandria 2007. Member of the Claude Partner Network." />
-  <meta property="og:description" content="Sovereign AI infrastructure built in Alexandria — deployed globally. TEOS stack: security, compliance, healthcare, intelligence." />
-  <meta property="og:title" content="Elmahrosa International — Sovereign AI Infrastructure" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://elmahrosa.org/" />
+
+  <title>Elmahrosa International — Sovereign AI Infrastructure</title>
+  <meta name="description" content="Elmahrosa International builds enterprise-grade AI security, intelligence, and compliance systems on the TEOS stack. Based in Alexandria. Registered Member · Claude Partner Network." />
+  <meta name="keywords" content="sovereign AI, AI security, MENA AI, enterprise AI, TEOS stack, Claude Partner Network, Alexandria, Egypt" />
+  <meta name="author" content="Ayman Seif, Elmahrosa International" />
+
   <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://elmahrosa.org" />
+  <meta property="og:url" content="https://elmahrosa.org/" />
+  <meta property="og:title" content="Elmahrosa International — Sovereign AI Infrastructure" />
+  <meta property="og:description" content="Enterprise AI security, intelligence, and compliance systems for institutions worldwide. Built in Alexandria. Registered Member · Claude Partner Network." />
+  <meta property="og:image" content="https://elmahrosa.org/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:site_name" content="Elmahrosa International" />
+  <meta property="og:locale" content="en_US" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:site" content="@king_teos" />
+  <meta name="twitter:creator" content="@king_teos" />
+  <meta name="twitter:title" content="Elmahrosa International — Sovereign AI Infrastructure" />
+  <meta name="twitter:description" content="Enterprise AI security, intelligence, and compliance systems for institutions worldwide. Built in Alexandria." />
+  <meta name="twitter:image" content="https://elmahrosa.org/og-image.png" />
+
+  <meta name="theme-color" content="#0a0d12" />
+  <link rel="icon" type="image/png" href="#contact" />
+  <link rel="apple-touch-icon" href="#contact" />
+  <link rel="manifest" href="#contact" />
+
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=DM+Mono:wght@300;400;500&family=Noto+Naskh+Arabic:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://elmahrosa.org/#organization",
+        "name": "Elmahrosa International",
+        "url": "https://elmahrosa.org",
+        "logo": "https://elmahrosa.org/logo.svg",
+        "description": "Sovereign AI infrastructure for institutions worldwide. Built in Alexandria.",
+        "foundingDate": "2007",
+        "foundingLocation": "Alexandria, Egypt",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "1st Floor, Kamarayet Roushdy Building",
+          "addressLocality": "Alexandria",
+          "postalCode": "21529",
+          "addressCountry": "EG"
+        },
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "email": "ayman@teosegypt.com",
+          "contactType": "General Inquiry"
+        },
+        "sameAs": [
+          "https://linkedin.com/in/aymanseif",
+          "https://github.com/Elmahrosa",
+          "https://x.com/elmahrosa",
+          "https://t.me/Elmahrosapi"
+        ],
+        "memberOf": {
+          "@type": "Organization",
+          "name": "Claude Partner Network"
+        }
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://elmahrosa.org/#website",
+        "url": "https://elmahrosa.org",
+        "name": "Elmahrosa International",
+        "publisher": { "@id": "https://elmahrosa.org/#organization" },
+        "inLanguage": ["en", "ar"]
+      },
+      {
+        "@type": "SoftwareApplication",
+        "name": "TEOS Sentinel Shield",
+        "url": "https://sentinel.teosegypt.com",
+        "applicationCategory": "SecurityApplication",
+        "operatingSystem": "Telegram",
+        "description": "Pre-execution AI security gateway for autonomous AI agents. Pre-execution risk assessment and policy verdicts for AI agent workflows.",
+        "author": { "@id": "https://elmahrosa.org/#organization" },
+      }
+    ]
+  }
+  </script>
+
   <style>
     :root {
-      --bg: #0a0d12; --surface: #0f1318; --surface-2: #141920;
-      --border: rgba(255,255,255,0.07); --border-accent: rgba(96,175,147,0.3);
-      --teal: #60af93; --teal-dim: rgba(96,175,147,0.15);
-      --gold: #D4A841; --gold-dim: rgba(212,168,65,0.12); --gold-border: rgba(212,168,65,0.3);
-      --text: #e8e6e1; --text-dim: rgba(232,230,225,0.55); --text-muted: rgba(232,230,225,0.3);
-      --mono: 'DM Mono', monospace; --serif: 'Cormorant Garamond', Georgia, serif;
+      --bg: #0a0d12;
+      --surface: #0f1318;
+      --surface-2: #141920;
+      --surface-glass: rgba(15,19,24,0.85);
+      --border: rgba(255,255,255,0.07);
+      --border-accent: rgba(96,175,147,0.3);
+      --border-gold: rgba(201,169,110,0.25);
+      --teal: #60af93;
+      --teal-dim: rgba(96,175,147,0.15);
+      --gold: #c9a96e;
+      --gold-dim: rgba(201,169,110,0.12);
+      --gold-bright: #d4a841;
+      --text: #e8e6e1;
+      --text-dim: rgba(232,230,225,0.55);
+      --text-muted: rgba(232,230,225,0.3);
+      --mono: 'DM Mono', ui-monospace, monospace;
+      --serif: 'Cormorant Garamond', Georgia, serif;
       --arabic: 'Noto Naskh Arabic', serif;
+      --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+      --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
     }
+
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-    html { scroll-behavior: smooth; }
-    body { background: var(--bg); color: var(--text); font-family: var(--serif); font-weight: 300; line-height: 1.7; overflow-x: hidden; }
+    html { scroll-behavior: smooth; font-size: 16px; }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: var(--serif);
+      font-weight: 300;
+      line-height: 1.7;
+      overflow-x: hidden;
+    }
     body.ar { font-family: var(--arabic); direction: rtl; }
-    body::before { content: ''; position: fixed; inset: 0; background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.035'/%3E%3C/svg%3E"); pointer-events: none; z-index: 0; opacity: 0.5; }
+
+    body::before {
+      content: '';
+      position: fixed;
+      inset: 0;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.03'/%3E%3C/svg%3E");
+      pointer-events: none;
+      z-index: 0;
+      opacity: 0.5;
+    }
+
+    a { color: inherit; text-decoration: none; }
+    img { display: block; max-width: 100%; }
+
     .container { max-width: 1120px; margin: 0 auto; padding: 0 2rem; position: relative; z-index: 1; }
-    .topbar { border-bottom: 1px solid var(--border); background: rgba(10,13,18,0.95); backdrop-filter: blur(16px); position: sticky; top: 0; z-index: 100; }
-    .topbar-inner { display: flex; align-items: center; justify-content: space-between; height: 40px; font-family: var(--mono); font-size: 0.66rem; letter-spacing: 0.07em; color: var(--text-dim); }
-    .badge { display: flex; align-items: center; gap: 0.5rem; }
-    .badge-dot { width: 5px; height: 5px; border-radius: 50%; background: var(--teal); box-shadow: 0 0 6px var(--teal); animation: pulse 2.5s ease-in-out infinite; }
-    @keyframes pulse { 0%,100%{opacity:1} 50%{opacity:0.35} }
-    .lang-toggle { display: flex; gap: 0.75rem; }
-    .lang-btn { background: none; border: none; cursor: pointer; font-family: var(--mono); font-size: 0.66rem; letter-spacing: 0.07em; color: var(--text-dim); padding: 0.15rem 0.45rem; border-radius: 2px; transition: color 0.2s, background 0.2s; }
+
+    .topbar {
+      border-bottom: 1px solid var(--border);
+      background: rgba(10,13,18,0.95);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+    .topbar-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 44px;
+      font-family: var(--mono);
+      font-size: 0.68rem;
+      letter-spacing: 0.06em;
+      color: var(--text-dim);
+    }
+    .topbar-badge { display: flex; align-items: center; gap: 0.5rem; }
+    .badge-dot {
+      width: 6px; height: 6px;
+      border-radius: 50%;
+      background: var(--teal);
+      box-shadow: 0 0 8px var(--teal);
+      animation: pulse 2.5s ease-in-out infinite;
+      flex-shrink: 0;
+    }
+    @keyframes pulse { 0%,100%{opacity:1;box-shadow:0 0 8px var(--teal);} 50%{opacity:0.4;box-shadow:0 0 3px var(--teal);} }
+
+    .lang-toggle { display: flex; gap: 0.5rem; }
+    .lang-btn {
+      background: none;
+      border: none;
+      cursor: pointer;
+      font-family: var(--mono);
+      font-size: 0.68rem;
+      letter-spacing: 0.06em;
+      color: var(--text-muted);
+      padding: 0.25rem 0.6rem;
+      border-radius: 3px;
+      transition: color 0.2s, background 0.2s;
+    }
     .lang-btn:hover, .lang-btn.active { color: var(--teal); background: var(--teal-dim); }
-    nav { border-bottom: 1px solid var(--border); background: rgba(10,13,18,0.88); backdrop-filter: blur(16px); position: sticky; top: 40px; z-index: 99; }
-    .nav-inner { display: flex; align-items: center; justify-content: space-between; height: 62px; }
-    .nav-logo { display: flex; align-items: center; gap: 0.9rem; text-decoration: none; color: var(--text); }
-    .logo-mark svg { display: block; }
-    .nav-logo-text { display: flex; flex-direction: column; gap: 0; }
-    .nav-logo-name { font-family: var(--serif); font-size: 1.05rem; font-weight: 500; line-height: 1.1; letter-spacing: 0.01em; }
-    .nav-logo-name em { font-style: italic; color: var(--gold); font-weight: 300; }
-    .nav-logo-sub { font-family: var(--mono); font-size: 0.54rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--text-muted); line-height: 1; }
+
+    nav {
+      border-bottom: 1px solid var(--border);
+      background: rgba(10,13,18,0.9);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      position: sticky;
+      top: 44px;
+      z-index: 99;
+    }
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 64px;
+    }
+    .nav-logo { display: flex; align-items: baseline; gap: 0.35rem; text-decoration: none; color: var(--text); }
+    .nav-logo-mark {
+      font-family: var(--serif);
+      font-size: 1.4rem;
+      font-weight: 600;
+      color: var(--teal);
+      line-height: 1;
+      transition: color 0.2s;
+    }
+    .nav-logo:hover .nav-logo-mark { color: var(--gold); }
+    .nav-logo-name { font-family: var(--serif); font-size: 1rem; font-weight: 400; letter-spacing: 0.02em; }
+    .nav-logo-name em { font-style: italic; color: var(--text-dim); }
     .nav-links { display: flex; align-items: center; gap: 2rem; list-style: none; }
-    .nav-links a { font-family: var(--mono); font-size: 0.7rem; letter-spacing: 0.09em; text-transform: uppercase; color: var(--text-dim); text-decoration: none; transition: color 0.2s; }
+    .nav-links a {
+      font-family: var(--mono);
+      font-size: 0.72rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      transition: color 0.2s;
+      position: relative;
+      padding-bottom: 2px;
+    }
+    .nav-links a::after {
+      content: '';
+      position: absolute;
+      bottom: -2px;
+      left: 0;
+      width: 0;
+      height: 1px;
+      background: var(--teal);
+      transition: width 0.3s var(--ease-out);
+    }
     .nav-links a:hover { color: var(--text); }
-    .nav-cta { color: var(--teal) !important; border: 1px solid var(--border-accent) !important; padding: 0.35rem 0.85rem; border-radius: 3px; transition: background 0.2s !important; }
-    .nav-cta:hover { background: var(--teal-dim) !important; }
-    .hero { min-height: 100vh; display: flex; flex-direction: column; justify-content: center; padding: 6rem 0 4rem; position: relative; overflow: hidden; }
-    .hero::before { content: ''; position: absolute; top: -20%; right: -10%; width: 60vw; height: 60vw; background: radial-gradient(ellipse, rgba(96,175,147,0.055) 0%, transparent 65%); pointer-events: none; }
-    .hero::after { content: ''; position: absolute; bottom: 10%; left: -15%; width: 40vw; height: 40vw; background: radial-gradient(ellipse, rgba(212,168,65,0.04) 0%, transparent 65%); pointer-events: none; }
-    .hero-eyebrow { font-family: var(--mono); font-size: 0.66rem; letter-spacing: 0.18em; text-transform: uppercase; color: var(--text-muted); margin-bottom: 1.25rem; display: flex; align-items: center; gap: 1rem; }
-    .hero-eyebrow::before { content:''; display:block; width:2rem; height:1px; background:var(--teal); }
-    .hero-est { font-family: var(--mono); font-size: 0.7rem; letter-spacing: 0.1em; color: var(--gold); margin-bottom: 2rem; border-left: 2px solid var(--gold); padding-left: 1rem; line-height: 1.7; opacity: 0.85; }
-    h1 { font-family: var(--serif); font-size: clamp(2.8rem, 6vw, 5.5rem); font-weight: 300; line-height: 1.08; letter-spacing: -0.01em; max-width: 820px; margin-bottom: 2rem; }
+    .nav-links a:hover::after { width: 100%; }
+    .nav-cta {
+      font-family: var(--mono);
+      font-size: 0.72rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--teal) !important;
+      border: 1px solid var(--border-accent);
+      padding: 0.4rem 1rem;
+      border-radius: 3px;
+      transition: background 0.2s, border-color 0.2s, box-shadow 0.2s !important;
+    }
+    .nav-cta::after { display: none !important; }
+    .nav-cta:hover { background: var(--teal-dim); border-color: var(--teal); box-shadow: 0 0 16px rgba(96,175,147,0.1); }
+
+    .nav-mobile-btn {
+      display: none;
+      background: none;
+      border: 1px solid var(--border);
+      cursor: pointer;
+      padding: 0.4rem 0.6rem;
+      flex-direction: column;
+      gap: 4px;
+      border-radius: 3px;
+    }
+    .nav-mobile-btn span { display: block; width: 18px; height: 1.5px; background: var(--text-dim); transition: all 0.3s var(--ease-out); }
+    .nav-mobile-btn.open span:nth-child(1) { transform: translateY(5.5px) rotate(45deg); }
+    .nav-mobile-btn.open span:nth-child(2) { opacity: 0; }
+    .nav-mobile-btn.open span:nth-child(3) { transform: translateY(-5.5px) rotate(-45deg); }
+
+    .nav-mobile-menu {
+      display: none;
+      border-top: 1px solid var(--border);
+      background: rgba(10,13,18,0.98);
+      backdrop-filter: blur(16px);
+      position: sticky;
+      top: 108px;
+      z-index: 98;
+      padding: 1.5rem 0;
+    }
+    .nav-mobile-menu.open { display: block; }
+    .nav-mobile-menu ul { list-style: none; padding: 0 2rem; display: flex; flex-direction: column; gap: 1rem; }
+    .nav-mobile-menu a {
+      font-family: var(--mono);
+      font-size: 0.8rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--text-dim);
+      transition: color 0.2s;
+    }
+    .nav-mobile-menu a:hover { color: var(--teal); }
+
+    .hero {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      padding: 6rem 0 4rem;
+      position: relative;
+      overflow: hidden;
+    }
+    .hero::before {
+      content: '';
+      position: absolute;
+      top: -20%; right: -10%;
+      width: 60vw; height: 60vw;
+      background: radial-gradient(ellipse, rgba(96,175,147,0.07) 0%, transparent 65%);
+      pointer-events: none;
+      animation: drift 20s ease-in-out infinite alternate;
+    }
+    .hero::after {
+      content: '';
+      position: absolute;
+      bottom: 10%; left: -15%;
+      width: 40vw; height: 40vw;
+      background: radial-gradient(ellipse, rgba(201,169,110,0.05) 0%, transparent 65%);
+      pointer-events: none;
+      animation: drift 25s ease-in-out infinite alternate-reverse;
+    }
+    @keyframes drift { from { transform: translate(0,0); } to { transform: translate(30px, -20px); } }
+
+    .hero-eyebrow {
+      font-family: var(--mono);
+      font-size: 0.68rem;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      margin-bottom: 1.5rem;
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+    }
+    .hero-eyebrow::before { content: ''; display: block; width: 2rem; height: 1px; background: var(--teal); }
+    .hero-est {
+      font-family: var(--mono);
+      font-size: 0.72rem;
+      letter-spacing: 0.1em;
+      color: var(--teal);
+      margin-bottom: 2rem;
+      border-left: 2px solid var(--teal);
+      padding-left: 1rem;
+      line-height: 1.6;
+    }
+    h1 {
+      font-family: var(--serif);
+      font-size: clamp(2.8rem, 6vw, 5.5rem);
+      font-weight: 300;
+      line-height: 1.08;
+      letter-spacing: -0.01em;
+      max-width: 880px;
+      margin-bottom: 2rem;
+    }
     h1 em { font-style: italic; color: var(--teal); }
-    .hero-sub { font-size: 1.05rem; color: var(--text-dim); max-width: 580px; line-height: 1.8; margin-bottom: 3rem; }
-    .hero-actions { display: flex; gap: 1rem; flex-wrap: wrap; }
-    .btn-primary { font-family: var(--mono); font-size: 0.73rem; letter-spacing: 0.08em; text-transform: uppercase; text-decoration: none; color: var(--bg); background: var(--teal); padding: 0.75rem 1.5rem; border-radius: 3px; transition: opacity 0.2s, transform 0.2s; display: inline-flex; align-items: center; gap: 0.5rem; }
-    .btn-primary:hover { opacity: 0.85; transform: translateY(-1px); }
-    .btn-ghost { font-family: var(--mono); font-size: 0.73rem; letter-spacing: 0.08em; text-transform: uppercase; text-decoration: none; color: var(--text-dim); border: 1px solid var(--border); padding: 0.75rem 1.5rem; border-radius: 3px; transition: border-color 0.2s, color 0.2s, transform 0.2s; display: inline-flex; align-items: center; gap: 0.5rem; }
-    .btn-ghost:hover { border-color: var(--gold-border); color: var(--gold); transform: translateY(-1px); }
-    .hero-ticker { margin-top: 5rem; font-family: var(--mono); font-size: 0.63rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--text-muted); overflow: hidden; white-space: nowrap; }
-    .hero-ticker span { display: inline-block; animation: ticker 22s linear infinite; }
-    .tdot { color: var(--gold); margin: 0 1.5rem; }
-    @keyframes ticker { 0%{transform:translateX(0)} 100%{transform:translateX(-50%)} }
+    .hero-sub {
+      font-size: 1.1rem;
+      color: var(--text-dim);
+      max-width: 600px;
+      line-height: 1.75;
+      margin-bottom: 3rem;
+    }
+    .hero-actions { display: flex; gap: 1rem; flex-wrap: wrap; margin-bottom: 1.5rem; }
+    .btn-primary {
+      font-family: var(--mono);
+      font-size: 0.75rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      text-decoration: none;
+      color: var(--bg);
+      background: var(--teal);
+      padding: 0.85rem 1.8rem;
+      border-radius: 3px;
+      transition: opacity 0.2s, transform 0.2s, box-shadow 0.2s;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+    .btn-primary:hover { opacity: 0.85; transform: translateY(-2px); box-shadow: 0 8px 24px rgba(96,175,147,0.2); }
+    .btn-ghost {
+      font-family: var(--mono);
+      font-size: 0.75rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      text-decoration: none;
+      color: var(--text-dim);
+      border: 1px solid var(--border);
+      padding: 0.85rem 1.8rem;
+      border-radius: 3px;
+      transition: border-color 0.2s, color 0.2s, transform 0.2s;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+    .btn-ghost:hover { border-color: var(--border-accent); color: var(--teal); transform: translateY(-2px); }
+
+    .hero-ticker {
+      margin-top: 4rem;
+      font-family: var(--mono);
+      font-size: 0.65rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      overflow: hidden;
+      white-space: nowrap;
+      border-top: 1px solid var(--border);
+      padding-top: 1.5rem;
+    }
+    .hero-ticker-inner { display: inline-flex; gap: 2rem; animation: ticker 22s linear infinite; }
+    .ticker-dot { color: var(--teal); }
+    @keyframes ticker { 0%{transform:translateX(0);} 100%{transform:translateX(-50%);} }
+
     section { padding: 7rem 0; position: relative; z-index: 1; }
-    .section-label { font-family: var(--mono); font-size: 0.61rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--teal); margin-bottom: 1rem; display: flex; align-items: center; gap: 0.75rem; }
-    .section-label::before { content:''; display:block; width:1.5rem; height:1px; background:var(--teal); }
-    h2 { font-family: var(--serif); font-size: clamp(2rem, 4vw, 3.2rem); font-weight: 300; line-height: 1.2; max-width: 680px; margin-bottom: 4rem; }
+    .section-label {
+      font-family: var(--mono);
+      font-size: 0.63rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--teal);
+      margin-bottom: 1rem;
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+    }
+    .section-label::before { content: ''; display: block; width: 1.5rem; height: 1px; background: var(--teal); }
+    h2 {
+      font-family: var(--serif);
+      font-size: clamp(2rem, 4vw, 3.2rem);
+      font-weight: 300;
+      line-height: 1.2;
+      max-width: 680px;
+      margin-bottom: 4rem;
+    }
     h2 em { font-style: italic; color: var(--teal); }
-    .products-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5px; background: var(--border); border: 1px solid var(--border); }
-    .product-card { background: var(--surface); padding: 2.5rem; transition: background 0.3s; position: relative; overflow: hidden; }
-    .product-card::before { content:''; position:absolute; top:0; left:0; right:0; height:1px; background: linear-gradient(90deg, transparent, var(--gold), transparent); transform: scaleX(0); transition: transform 0.4s; }
+
+    /* ── PRODUCT HUNT ── */
+    .ph-section {
+      padding: 5rem 0;
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+      background: linear-gradient(180deg, transparent, rgba(96,175,147,0.025), transparent);
+    }
+    .ph-section .section-label { justify-content: center; }
+    .ph-section .section-label::before { display: none; }
+    .ph-heading {
+      font-family: var(--serif);
+      font-size: clamp(1.6rem, 3vw, 2.4rem);
+      font-weight: 300;
+      text-align: center;
+      margin-bottom: 0.75rem;
+      line-height: 1.2;
+    }
+    .ph-heading em { font-style: italic; color: var(--teal); }
+    .ph-sub {
+      text-align: center;
+      font-size: 0.95rem;
+      color: var(--text-dim);
+      max-width: 520px;
+      margin: 0 auto 3rem;
+      line-height: 1.7;
+    }
+    .ph-card {
+      max-width: 700px;
+      margin: 0 auto;
+      background: var(--surface-glass);
+      border: 1px solid var(--border-gold);
+      border-radius: 8px;
+      padding: 2.5rem;
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      box-shadow: 0 0 60px rgba(201,169,110,0.06), inset 0 1px 0 rgba(255,255,255,0.03);
+      transition: box-shadow 0.4s, border-color 0.4s;
+    }
+    .ph-card:hover { box-shadow: 0 0 80px rgba(201,169,110,0.1), inset 0 1px 0 rgba(255,255,255,0.04); border-color: rgba(201,169,110,0.4); }
+    .ph-card iframe {
+      width: 100%;
+      height: 405px;
+      border: none;
+      border-radius: 4px;
+      display: block;
+    }
+    .ph-badge-row {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 1.5rem;
+      margin-top: 2rem;
+      flex-wrap: wrap;
+    }
+    .ph-badge-row a { transition: opacity 0.2s; }
+    .ph-badge-row a:hover { opacity: 0.8; }
+
+    /* ── PRODUCTS ── */
+    .products-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1.5px;
+      background: var(--border);
+      border: 1px solid var(--border);
+    }
+    .product-card {
+      background: var(--surface);
+      padding: 2.5rem;
+      transition: background 0.3s;
+      position: relative;
+      overflow: hidden;
+    }
+    .product-card::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, var(--teal), transparent);
+      transform: scaleX(0);
+      transition: transform 0.5s var(--ease-out);
+    }
     .product-card:hover::before { transform: scaleX(1); }
     .product-card:hover { background: var(--surface-2); }
-    .product-meta { display:flex; align-items:center; justify-content:space-between; margin-bottom:1.5rem; }
-    .product-num { font-family:var(--mono); font-size:0.59rem; letter-spacing:0.14em; color:var(--text-muted); }
-    .product-status { font-family:var(--mono); font-size:0.57rem; letter-spacing:0.12em; text-transform:uppercase; padding:0.18rem 0.5rem; border-radius:2px; }
-    .status-live { color:var(--teal); background:var(--teal-dim); border:1px solid var(--border-accent); }
-    .status-pilot { color:var(--gold); background:var(--gold-dim); border:1px solid var(--gold-border); }
-    .product-category { font-family:var(--mono); font-size:0.59rem; letter-spacing:0.13em; text-transform:uppercase; color:var(--text-muted); margin-bottom:0.75rem; }
-    .product-card h3 { font-family:var(--serif); font-size:1.55rem; font-weight:400; margin-bottom:1rem; line-height:1.15; }
-    .product-card h3 em { font-style:italic; color:var(--gold); }
-    .product-card p { font-size:0.93rem; color:var(--text-dim); line-height:1.72; margin-bottom:1.5rem; }
-    .product-link { font-family:var(--mono); font-size:0.66rem; letter-spacing:0.1em; text-transform:uppercase; text-decoration:none; color:var(--teal); display:inline-flex; align-items:center; gap:0.4rem; transition:gap 0.2s; }
-    .product-link:hover { gap:0.7rem; }
-    .principles-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:2rem; }
-    .principle { padding:2rem 0; border-top:1px solid var(--border); }
-    .principle-index { font-family:var(--mono); font-size:0.59rem; letter-spacing:0.15em; color:var(--text-muted); margin-bottom:1.5rem; }
-    .principle h4 { font-family:var(--serif); font-size:1.18rem; font-weight:400; margin-bottom:0.75rem; }
-    .principle p { font-size:0.88rem; color:var(--text-dim); line-height:1.72; }
-    .partner-block { border:1px solid var(--border); background:var(--surface); padding:3.5rem; display:grid; grid-template-columns:1fr 1fr; gap:4rem; align-items:start; }
-    .partner-stats { display:grid; grid-template-columns:1fr 1fr; gap:2rem; margin-top:2rem; }
-    .stat-item { border-top:1px solid var(--border); padding-top:1rem; }
-    .stat-number { font-family:var(--serif); font-size:2.4rem; font-weight:300; line-height:1; margin-bottom:0.4rem; }
-    .stat-number sup { font-size:1rem; color:var(--teal); }
-    .stat-label { font-family:var(--mono); font-size:0.59rem; letter-spacing:0.1em; text-transform:uppercase; color:var(--text-muted); line-height:1.4; }
-    .about-grid { display:grid; grid-template-columns:1fr 330px; gap:5rem; align-items:start; }
-    .about-text p { font-size:1.03rem; color:var(--text-dim); line-height:1.85; margin-bottom:1.5rem; }
-    .about-text p strong { color:var(--text); font-weight:500; }
-    .company-facts { border-top:1px solid var(--border); }
-    .fact-row { display:flex; justify-content:space-between; align-items:baseline; padding:1rem 0; border-bottom:1px solid var(--border); gap:1rem; }
-    .fact-key { font-family:var(--mono); font-size:0.61rem; letter-spacing:0.1em; text-transform:uppercase; color:var(--text-muted); }
-    .fact-value { font-family:var(--serif); font-size:0.98rem; color:var(--text); text-align:right; }
-    .fact-value em { font-style:normal; color:var(--gold); }
-    .repos-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:1rem; margin-top:3rem; }
-    .repo-card { background:var(--surface); border:1px solid var(--border); padding:1.4rem; border-radius:4px; transition:border-color 0.2s, background 0.2s; text-decoration:none; display:block; }
-    .repo-card:hover { border-color:var(--gold-border); background:var(--surface-2); }
-    .repo-name { font-family:var(--mono); font-size:0.76rem; color:var(--gold); margin-bottom:0.55rem; }
-    .repo-badge { display:inline-block; font-family:var(--mono); font-size:0.52rem; letter-spacing:0.1em; text-transform:uppercase; padding:0.1rem 0.4rem; border-radius:2px; margin-left:0.4rem; vertical-align:middle; }
-    .badge-public { color:var(--teal); background:var(--teal-dim); border:1px solid var(--border-accent); }
-    .badge-private { color:var(--text-muted); background:rgba(255,255,255,0.04); border:1px solid var(--border); }
-    .repo-desc { font-size:0.8rem; color:var(--text-dim); line-height:1.52; margin-bottom:0.8rem; }
-    .repo-lang { font-family:var(--mono); font-size:0.59rem; letter-spacing:0.09em; color:var(--text-muted); text-transform:uppercase; display:flex; align-items:center; gap:0.35rem; }
-    .ldot { display:inline-block; width:7px; height:7px; border-radius:50%; flex-shrink:0; }
-    .l-ts { background:#3178c6; } .l-js { background:#f1e05a; } .l-py { background:#3572A5; } .l-html { background:#e34c26; } .l-ps { background:#012456; }
-    .contact-grid { display:grid; grid-template-columns:repeat(4,1fr); gap:1.5px; background:var(--border); border:1px solid var(--border); }
-    .contact-item { background:var(--surface); padding:2rem; transition:background 0.2s; }
-    .contact-item:hover { background:var(--surface-2); }
-    .contact-label { font-family:var(--mono); font-size:0.59rem; letter-spacing:0.14em; text-transform:uppercase; color:var(--text-muted); margin-bottom:0.75rem; }
-    .contact-link { font-family:var(--serif); font-size:0.93rem; color:var(--teal); text-decoration:none; transition:opacity 0.2s; word-break:break-all; }
-    .contact-link:hover { opacity:0.75; }
-    footer { border-top:1px solid var(--border); padding:4rem 0 2rem; position:relative; z-index:1; }
-    .footer-grid { display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:3rem; margin-bottom:3rem; }
-    .footer-brand-row { display:flex; align-items:center; gap:0.9rem; margin-bottom:0.75rem; }
-    .footer-brand p { font-size:0.85rem; color:var(--text-muted); line-height:1.7; max-width:260px; }
-    .footer-col h5 { font-family:var(--mono); font-size:0.59rem; letter-spacing:0.14em; text-transform:uppercase; color:var(--text-muted); margin-bottom:1rem; }
-    .footer-col ul { list-style:none; }
-    .footer-col ul li { margin-bottom:0.5rem; }
-    .footer-col ul li a { font-size:0.85rem; color:var(--text-dim); text-decoration:none; transition:color 0.2s; }
-    .footer-col ul li a:hover { color:var(--gold); }
-    .footer-col address { font-style:normal; font-size:0.8rem; color:var(--text-dim); line-height:1.85; }
-    .footer-bottom { display:flex; align-items:center; justify-content:space-between; padding-top:2rem; border-top:1px solid var(--border); font-family:var(--mono); font-size:0.6rem; letter-spacing:0.06em; color:var(--text-muted); }
-    body.ar .hero-eyebrow::before, body.ar .section-label::before { display:none; }
-    body.ar .hero-eyebrow::after, body.ar .section-label::after { content:''; display:block; width:1.5rem; height:1px; background:var(--teal); }
-    body.ar .hero-est { border-left:none; border-right:2px solid var(--gold); padding-left:0; padding-right:1rem; }
-    body.ar .fact-value { text-align:left; }
-    @media(max-width:900px) { .products-grid,.principles-grid,.contact-grid { grid-template-columns:1fr; } .partner-block { grid-template-columns:1fr; gap:2rem; } .about-grid { grid-template-columns:1fr; gap:2rem; } .footer-grid { grid-template-columns:1fr 1fr; gap:2rem; } .repos-grid { grid-template-columns:1fr 1fr; } .nav-links { display:none; } }
-    @media(max-width:540px) { .repos-grid { grid-template-columns:1fr; } .footer-grid { grid-template-columns:1fr; } h1 { font-size:2.4rem; } .contact-grid { grid-template-columns:1fr 1fr; } }
-    .fade-in { opacity:0; transform:translateY(16px); transition:opacity 0.6s ease, transform 0.6s ease; }
-    .fade-in.visible { opacity:1; transform:translateY(0); }
+    .product-meta { display: flex; align-items: center; justify-content: space-between; margin-bottom: 1.5rem; }
+    .product-num { font-family: var(--mono); font-size: 0.6rem; letter-spacing: 0.15em; color: var(--text-muted); }
+    .product-status { font-family: var(--mono); font-size: 0.58rem; letter-spacing: 0.12em; text-transform: uppercase; padding: 0.2rem 0.5rem; border-radius: 2px; }
+    .status-live { color: var(--teal); background: var(--teal-dim); border: 1px solid var(--border-accent); }
+    .status-pilot { color: var(--gold); background: var(--gold-dim); border: 1px solid rgba(201,169,110,0.25); }
+    .product-category { font-family: var(--mono); font-size: 0.6rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--text-muted); margin-bottom: 0.75rem; }
+    .product-card h3 { font-family: var(--serif); font-size: 1.6rem; font-weight: 400; margin-bottom: 1rem; line-height: 1.15; }
+    .product-card h3 em { font-style: italic; color: var(--teal); }
+    .product-card p { font-size: 0.95rem; color: var(--text-dim); line-height: 1.7; margin-bottom: 1.5rem; }
+    .product-link {
+      font-family: var(--mono);
+      font-size: 0.68rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      text-decoration: none;
+      color: var(--teal);
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      transition: gap 0.25s var(--ease-out), opacity 0.2s;
+    }
+    .product-link:hover { gap: 0.8rem; opacity: 0.8; }
+
+    /* ── PRINCIPLES ── */
+    .principles-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2rem; }
+    .principle { padding: 2rem 0; border-top: 1px solid var(--border); transition: border-color 0.3s; }
+    .principle:hover { border-color: rgba(96,175,147,0.3); }
+    .principle-index { font-family: var(--mono); font-size: 0.6rem; letter-spacing: 0.15em; color: var(--text-muted); margin-bottom: 1.5rem; }
+    .principle h4 { font-family: var(--serif); font-size: 1.2rem; font-weight: 400; margin-bottom: 0.75rem; }
+    .principle p { font-size: 0.9rem; color: var(--text-dim); line-height: 1.7; }
+
+    /* ── TRUST SIGNALS ── */
+    .trust-section {
+      background: linear-gradient(180deg, transparent, rgba(201,169,110,0.03), transparent);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+    .trust-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5px; background: var(--border); border: 1px solid var(--border); margin-top: 4rem; }
+    .trust-card {
+      background: var(--surface);
+      padding: 2.5rem;
+      transition: background 0.3s, box-shadow 0.3s;
+      position: relative;
+      overflow: hidden;
+    }
+    .trust-card::after {
+      content: '';
+      position: absolute;
+      bottom: 0; left: 2.5rem; right: 2.5rem;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, var(--gold), transparent);
+      transform: scaleX(0);
+      transition: transform 0.5s var(--ease-out);
+    }
+    .trust-card:hover { background: var(--surface-2); }
+    .trust-card:hover::after { transform: scaleX(1); }
+    .trust-card-icon {
+      width: 36px; height: 36px;
+      border: 1px solid var(--border-gold);
+      border-radius: 3px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 1.5rem;
+      font-family: var(--mono);
+      font-size: 0.7rem;
+      color: var(--gold);
+      letter-spacing: 0.1em;
+    }
+    .trust-card h4 { font-family: var(--serif); font-size: 1.15rem; font-weight: 400; margin-bottom: 0.75rem; }
+    .trust-card p { font-size: 0.88rem; color: var(--text-dim); line-height: 1.7; margin-bottom: 1rem; }
+    .trust-card a {
+      font-family: var(--mono);
+      font-size: 0.6rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--gold);
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.3rem;
+      transition: gap 0.2s, opacity 0.2s;
+    }
+    .trust-card a:hover { gap: 0.6rem; opacity: 0.8; }
+
+
+    .domain-summary { display:grid; grid-template-columns:1fr 1fr; gap:1.5rem; margin-bottom:2rem; }
+    .domain-group { background:var(--surface); border:1px solid var(--border); padding:1.5rem; }
+    .domain-group h3 { font-family:var(--serif); font-size:1.25rem; font-weight:400; margin-bottom:1rem; }
+    .domain-list { list-style:none; display:grid; gap:0.65rem; }
+    .domain-list li { display:flex; justify-content:space-between; align-items:baseline; gap:1rem; border-bottom:1px solid var(--border); padding:0.35rem 0; font-family:var(--mono); font-size:0.68rem; }
+    .domain-list a { color:var(--teal); text-decoration:none; overflow-wrap:anywhere; }
+    .domain-list a:hover { text-decoration:underline; }
+    .domain-all { margin-top:1.5rem; }
+    .domain-grid { grid-template-columns:repeat(2,minmax(0,1fr)); column-gap:2rem; }
+
+    /* ── PARTNER ── */
+    .partner-block {
+      border: 1px solid var(--border);
+      background: var(--surface);
+      padding: 3.5rem;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 4rem;
+      align-items: start;
+      transition: border-color 0.3s;
+    }
+    .partner-block:hover { border-color: rgba(96,175,147,0.15); }
+    .partner-stats { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; margin-top: 2rem; }
+    .credential-records { grid-column: 1 / -1; border-top: 1px solid var(--border); padding-top: 2rem; margin-top: 0.5rem; }
+    .credential-heading h3 { font-family: var(--serif); font-size: 1.45rem; font-weight: 400; margin-bottom: 0.5rem; }
+    .credential-heading p, .credential-note { color: var(--text-dim); font-size: 0.82rem; line-height: 1.75; }
+    .credential-feature { display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding: 1rem 0; border-bottom: 1px solid var(--border); }
+    .credential-feature strong, .credential-feature span { display: block; }
+    .credential-feature strong { font-size: 0.9rem; font-weight: 500; }
+    .credential-feature span { color: var(--text-dim); font-size: 0.76rem; margin-top: 0.3rem; }
+    .credential-feature a, .credential-list a { color: var(--teal); text-decoration: none; font-size: 0.78rem; }
+    .credential-feature a:hover, .credential-list a:hover { text-decoration: underline; }
+    .credential-feature .credential-status { color: var(--text-dim); white-space: nowrap; }
+    .credential-subheading { font-family: var(--mono); font-size: 0.68rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--text-dim); margin: 1.5rem 0 0.75rem; }
+    .credential-list { list-style: none; display: grid; grid-template-columns: 1fr 1fr; gap: 0.65rem 1.5rem; padding: 0; margin: 0 0 1rem; }
+    .credential-list li { border-bottom: 1px solid var(--border); padding: 0.45rem 0; }
+    .credential-list a { display: flex; justify-content: space-between; gap: 0.5rem; }
+    .credential-note { margin-top: 1rem; }
+    .stat-item { border-top: 1px solid var(--border); padding-top: 1rem; transition: border-color 0.3s; }
+    .stat-item:hover { border-color: rgba(96,175,147,0.3); }
+    .stat-number { font-family: var(--serif); font-size: 2.4rem; font-weight: 300; color: var(--text); line-height: 1; margin-bottom: 0.4rem; }
+    .stat-number sup { font-size: 1rem; color: var(--teal); }
+    .stat-label { font-family: var(--mono); font-size: 0.6rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--text-muted); line-height: 1.4; }
+
+    /* ── ABOUT ── */
+    .about-grid { display: grid; grid-template-columns: 1fr 340px; gap: 5rem; align-items: start; }
+    .about-text p { font-size: 1.05rem; color: var(--text-dim); line-height: 1.85; margin-bottom: 1.5rem; }
+    .about-text p strong { color: var(--text); font-weight: 500; }
+    .company-facts { border-top: 1px solid var(--border); }
+    .fact-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      padding: 1rem 0;
+      border-bottom: 1px solid var(--border);
+      gap: 1rem;
+      transition: background 0.2s;
+    }
+    .fact-row:hover { background: rgba(255,255,255,0.01); }
+    .fact-key { font-family: var(--mono); font-size: 0.62rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--text-muted); }
+    .fact-value { font-family: var(--serif); font-size: 1rem; color: var(--text); text-align: right; }
+    .fact-value em { font-style: normal; color: var(--teal); }
+
+    /* ── REPOS ── */
+    .repos-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; margin-top: 3rem; }
+    .repo-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      padding: 1.5rem;
+      border-radius: 4px;
+      transition: border-color 0.25s, background 0.25s, transform 0.25s;
+      text-decoration: none;
+      display: block;
+    }
+    .repo-card:hover { border-color: var(--border-accent); background: var(--surface-2); transform: translateY(-2px); }
+    .repo-name { font-family: var(--mono); font-size: 0.78rem; color: var(--teal); margin-bottom: 0.6rem; letter-spacing: 0.02em; }
+    .repo-desc { font-size: 0.82rem; color: var(--text-dim); line-height: 1.5; margin-bottom: 0.8rem; }
+    .repo-lang { font-family: var(--mono); font-size: 0.6rem; letter-spacing: 0.1em; color: var(--text-muted); text-transform: uppercase; display: flex; align-items: center; gap: 0.4rem; }
+    .repo-lang-dot { display: inline-block; width: 6px; height: 6px; border-radius: 50%; flex-shrink: 0; }
+    .lang-js { background: #f1e05a; }
+    .lang-ts { background: #3178c6; }
+    .lang-py { background: #3572A5; }
+    .lang-html { background: #e34c26; }
+
+    /* ── CONTACT ── */
+    .contact-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.5px; background: var(--border); border: 1px solid var(--border); }
+    .contact-item { background: var(--surface); padding: 2rem; transition: background 0.2s; }
+    .contact-item:hover { background: var(--surface-2); }
+    .contact-label { font-family: var(--mono); font-size: 0.6rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--text-muted); margin-bottom: 0.75rem; }
+    .contact-link { font-family: var(--serif); font-size: 0.95rem; color: var(--teal); text-decoration: none; transition: opacity 0.2s; word-break: break-all; display: block; }
+    .contact-link:hover { opacity: 0.7; }
+
+    /* ── FOOTER ── */
+    footer { border-top: 1px solid var(--border); padding: 4rem 0 2rem; position: relative; z-index: 1; }
+    .footer-grid { display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 3rem; margin-bottom: 3rem; }
+    .footer-brand p { font-size: 0.88rem; color: var(--text-muted); margin-top: 0.75rem; line-height: 1.7; max-width: 280px; }
+    .footer-col h5 { font-family: var(--mono); font-size: 0.6rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--text-muted); margin-bottom: 1rem; }
+    .footer-col ul { list-style: none; }
+    .footer-col ul li { margin-bottom: 0.5rem; }
+    .footer-col ul li a { font-size: 0.88rem; color: var(--text-dim); text-decoration: none; transition: color 0.2s; }
+    .footer-col ul li a:hover { color: var(--teal); }
+    .footer-col address { font-style: normal; font-size: 0.83rem; color: var(--text-dim); line-height: 1.8; }
+    .footer-bottom {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-top: 2rem;
+      border-top: 1px solid var(--border);
+      font-family: var(--mono);
+      font-size: 0.62rem;
+      letter-spacing: 0.06em;
+      color: var(--text-muted);
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+    .footer-links { display: flex; gap: 1.5rem; }
+    .footer-links a { color: var(--text-muted); text-decoration: none; transition: color 0.2s; }
+    .footer-links a:hover { color: var(--teal); }
+
+    /* ── SCROLL REVEALS ── */
+    .fade-in { opacity: 0; transform: translateY(20px); transition: opacity 0.7s var(--ease-out), transform 0.7s var(--ease-out); }
+    .fade-in.visible { opacity: 1; transform: translateY(0); }
+    .fade-in-delay-1 { transition-delay: 0.1s; }
+    .fade-in-delay-2 { transition-delay: 0.2s; }
+    .fade-in-delay-3 { transition-delay: 0.3s; }
+
+    /* ── RTL ── */
+    body.ar .section-label::before, body.ar .hero-eyebrow::before { display: none; }
+    body.ar .section-label::after, body.ar .hero-eyebrow::after { content: ''; display: block; width: 1.5rem; height: 1px; background: var(--teal); }
+    body.ar .hero-est { border-left: none; border-right: 2px solid var(--teal); padding-left: 0; padding-right: 1rem; }
+    body.ar .fact-value { text-align: left; }
+    body.ar nav { direction: rtl; }
+    body.ar .nav-links { flex-direction: row-reverse; }
+
+    /* ── RESPONSIVE ── */
+    @media (max-width: 1024px) {
+      .trust-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+    @media (max-width: 900px) {
+      .products-grid, .principles-grid, .contact-grid { grid-template-columns: 1fr; }
+      .partner-block { grid-template-columns: 1fr; gap: 2rem; }
+      .credential-list { grid-template-columns: 1fr; }
+      .credential-feature { align-items: flex-start; flex-direction: column; }
+      .about-grid { grid-template-columns: 1fr; gap: 2rem; }
+      .footer-grid { grid-template-columns: 1fr 1fr; gap: 2rem; }
+      .repos-grid { grid-template-columns: 1fr 1fr; }
+      .nav-links { display: none; }
+      .nav-mobile-btn { display: flex; }
+    }
+    @media (max-width: 640px) {
+      .repos-grid, .trust-grid { grid-template-columns: 1fr; }
+      .footer-grid { grid-template-columns: 1fr; }
+      h1 { font-size: 2.4rem; }
+      .ph-card { padding: 1.5rem; }
+      .ph-card iframe { height: 300px; }
+      .footer-bottom { flex-direction: column; align-items: flex-start; }
+    }
+    @media (min-width: 1600px) {
+      .container { max-width: 1320px; }
+      h1 { font-size: 6.5rem; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { scroll-behavior: auto !important; animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; }
+      .fade-in { opacity: 1; transform: none; }
+    }
+
+    /* ── FOCUS / ACCESSIBILITY ── */
+    :focus-visible { outline: 2px solid var(--teal); outline-offset: 3px; }
+    .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
   </style>
 </head>
+
 <body class="en">
+
 <div class="topbar">
   <div class="container topbar-inner">
-    <div class="badge">
-      <span class="badge-dot"></span>
-      <span data-en="Member · Claude Partner Network · Alexandria, Egypt" data-ar="عضو · شبكة شركاء كلود · الإسكندرية، مصر">Member · Claude Partner Network · Alexandria, Egypt</span>
+    <div class="topbar-badge">
+      <span class="badge-dot" aria-hidden="true"></span>
+      <span data-en="Registered Member · Claude Partner Network" data-ar="عضو · شبكة شركاء كلود">Registered Member · Claude Partner Network</span>
     </div>
     <div class="lang-toggle">
-      <button class="lang-btn active" id="btn-en" onclick="setLang('en')">EN</button>
-      <button class="lang-btn" id="btn-ar" onclick="setLang('ar')">عربي</button>
+      <button class="lang-btn active" id="btn-en" onclick="setLang('en')" aria-label="Switch to English">EN</button>
+      <button class="lang-btn" id="btn-ar" onclick="setLang('ar')" aria-label="التبديل إلى العربية">عربي</button>
     </div>
   </div>
 </div>
-<nav>
+
+<nav role="navigation" aria-label="Main navigation">
   <div class="container nav-inner">
-    <a href="#" class="nav-logo">
-      <div class="logo-mark">
-        <svg width="36" height="36" viewBox="-52 -52 104 104" xmlns="http://www.w3.org/2000/svg">
-          <circle cx="0" cy="0" r="48" fill="none" stroke="#D4A841" stroke-width="1.5"/>
-          <line x1="-22" y1="22" x2="-22" y2="-18" stroke="#D4A841" stroke-width="3.5" stroke-linecap="square"/>
-          <line x1="22" y1="22" x2="22" y2="-18" stroke="#D4A841" stroke-width="3.5" stroke-linecap="square"/>
-          <line x1="-22" y1="-18" x2="0" y2="6" stroke="#D4A841" stroke-width="3.5" stroke-linecap="square"/>
-          <line x1="22" y1="-18" x2="0" y2="6" stroke="#D4A841" stroke-width="3.5" stroke-linecap="square"/>
-          <circle cx="0" cy="-26" r="3.5" fill="#D4A841"/>
-          <line x1="-28" y1="28" x2="28" y2="28" stroke="#D4A841" stroke-width="1.5"/>
-        </svg>
-      </div>
-      <div class="nav-logo-text">
-        <span class="nav-logo-name">Elmahrosa <em>International</em></span>
-        <span class="nav-logo-sub" data-en="Sovereign · AI · Infrastructure" data-ar="بنية تحتية · ذكاء اصطناعي · سيادي">Sovereign · AI · Infrastructure</span>
-      </div>
+    <a href="#contact" class="nav-logo" aria-label="Elmahrosa International — Home">
+      <span class="nav-logo-mark" aria-hidden="true">E</span>
+      <span class="nav-logo-name">Elmahrosa <em>International</em></span>
     </a>
-    <ul class="nav-links">
+    <ul class="nav-links" role="list">
       <li><a href="#products" data-en="Products" data-ar="المنتجات">Products</a></li>
       <li><a href="#approach" data-en="Approach" data-ar="المنهجية">Approach</a></li>
-      <li><a href="#partner" data-en="Partners" data-ar="الشركاء">Partners</a></li>
+      <li><a href="#partner" data-en="Partner" data-ar="الشراكة">Partner</a></li>
       <li><a href="#about" data-en="About" data-ar="عن الشركة">About</a></li>
-      <li><a href="/trust" data-en="Trust Center" data-ar="مركز الثقة">Trust Center</a></li>
       <li><a href="#contact" class="nav-cta" data-en="Get in touch →" data-ar="تواصل معنا ←">Get in touch →</a></li>
     </ul>
+    <button class="nav-mobile-btn" id="mobileMenuBtn" aria-label="Toggle navigation menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
   </div>
 </nav>
-<section class="hero">
+
+<div class="nav-mobile-menu" id="mobileMenu" role="navigation" aria-label="Mobile navigation">
+  <ul>
+    <li><a href="#products" data-en="Products" data-ar="المنتجات">Products</a></li>
+    <li><a href="#approach" data-en="Approach" data-ar="المنهجية">Approach</a></li>
+    <li><a href="#partner" data-en="Partner" data-ar="الشراكة">Partner</a></li>
+    <li><a href="#about" data-en="About" data-ar="عن الشركة">About</a></li>
+    <li><a href="#contact" data-en="Get in touch →" data-ar="تواصل معنا ←">Get in touch →</a></li>
+  </ul>
+</div>
+
+<main>
+
+<!-- HERO -->
+<section class="hero" aria-labelledby="hero-h1">
   <div class="container">
-    <div class="hero-eyebrow" data-en="Sovereign AI Infrastructure · Built in Alexandria for the World" data-ar="بنية تحتية سيادية للذكاء الاصطناعي · مبنية في الإسكندرية للعالم">Sovereign AI Infrastructure · Built in Alexandria for the World</div>
-    <div class="hero-est"><span data-en="Founded 2007 · Dev division active 2020 · 81 repositories · Deployed globally" data-ar="تأسست ٢٠٠٧ · قسم التطوير نشط منذ ٢٠٢٠ · ٨١ مستودعاً · منتشرة عالمياً">Founded 2007 · Dev division active 2020 · 81 repositories · Deployed globally</span></div>
-    <h1 class="fade-in"><span data-en="Frontier AI, built in Alexandria. <em>Deployed everywhere.</em>" data-ar="ذكاء اصطناعي حدودي، مبني في الإسكندرية. <em>منتشر في كل مكان.</em>">Frontier AI, built in Alexandria. <em>Deployed everywhere.</em></span></h1>
-    <p class="hero-sub fade-in" data-en="Elmahrosa International builds enterprise-grade AI security, intelligence, and compliance systems on the TEOS stack. Originated in Alexandria. Deployed globally — from Cairo to Riyadh, Jakarta to London, and every institution that demands sovereign AI." data-ar="تبني المحروسة الدولية أنظمة أمان ومعرفة وامتثال للذكاء الاصطناعي على مستوى المؤسسات. أصلها في الإسكندرية. منتشرة عالمياً.">Elmahrosa International builds enterprise-grade AI security, intelligence, and compliance systems on the TEOS stack. Originated in Alexandria. Deployed globally — from Cairo to Riyadh, Jakarta to London, and every institution that demands sovereign AI.</p>
-    <div class="hero-actions fade-in">
-      <a href="#products" class="btn-primary" data-en="Explore the stack →" data-ar="استكشف الحزمة ←">Explore the stack →</a>
-      <a href="#partner" class="btn-ghost" data-en="Partner with us →" data-ar="شاركنا ←">Partner with us →</a>
+    <div class="hero-eyebrow">
+      
+      <span data-en="Sovereign AI Infrastructure" data-ar="جدار حماية تنفيذ الذكاء الاصطناعي">AI Execution Firewall</span>
     </div>
-    <div class="hero-ticker"><span><span class="tdot">◆</span><span data-en="Built in Alexandria" data-ar="مبني في الإسكندرية">Built in Alexandria</span><span class="tdot">◆</span><span data-en="Founded 2007 · Dev 2020" data-ar="تأسس ٢٠٠٧ · التطوير ٢٠٢٠">Founded 2007 · Dev 2020</span><span class="tdot">◆</span><span data-en="Claude Partner Network" data-ar="شبكة شركاء كلود">Claude Partner Network</span><span class="tdot">◆</span><span data-en="Deployed on Every Continent" data-ar="منتشر في كل قارة">Deployed on Every Continent</span><span class="tdot">◆</span><span data-en="81 Repositories · 4 Live Products" data-ar="٧١ مستودعاً · ٤ منتجات مباشرة">81 Repositories · 4 Live Products</span><span class="tdot">◆</span><span data-en="Built in Alexandria" data-ar="مبني في الإسكندرية">Built in Alexandria</span><span class="tdot">◆</span><span data-en="Founded 2007 · Dev 2020" data-ar="تأسس ٢٠٠٧ · التطوير ٢٠٢٠">Founded 2007 · Dev 2020</span><span class="tdot">◆</span><span data-en="Claude Partner Network" data-ar="شبكة شركاء كلود">Claude Partner Network</span><span class="tdot">◆</span><span data-en="Deployed on Every Continent" data-ar="منتشر في كل قارة">Deployed on Every Continent</span><span class="tdot">◆</span><span data-en="81 Repositories · 4 Live Products" data-ar="٧١ مستودعاً · ٤ منتجات مباشرة">81 Repositories · 4 Live Products</span></span></div>
+    <div class="hero-est">
+      <span data-en="Est. Alexandria · Founded 2007 · Registered Member · Claude Partner Network" data-ar="التأسيس: الإسكندرية · تأسست عام ٢٠٠٧ · عضو شبكة شركاء كلود">Est. Alexandria · Founded 2007 · Registered Member · Claude Partner Network</span>
+    </div>
+    <h1 id="hero-h1" class="fade-in">
+      <span data-en="Sovereign AI systems, engineered in <em>Alexandria.</em>" data-ar="أنظمة ذكاء اصطناعي سيادية، تُهندس في <em>الإسكندرية.</em>">Sovereign AI systems, engineered in <em>Alexandria.</em></span>
+    </h1>
+    <p class="hero-sub fade-in fade-in-delay-1" data-en="Elmahrosa International builds AI security, intelligence, and compliance systems on the TEOS stack. Founded in Alexandria in 2007, with software and AI engineering active since 2020. Built for institutions that require control, accountability, and operational clarity." data-ar="تطوّر المحروسة الدولية أنظمة أمن وذكاء وامتثال للذكاء الاصطناعي ضمن منظومة TEOS. تأسست في الإسكندرية عام ٢٠٠٧، ويعمل نشاطها الهندسي في البرمجيات والذكاء الاصطناعي منذ ٢٠٢٠.">
+      Elmahrosa International builds AI security, intelligence, and compliance systems on the TEOS stack. Founded in Alexandria in 2007, with software and AI engineering active since 2020. Built for institutions that require control, accountability, and operational clarity.
+    </p>
+    <div class="hero-actions fade-in fade-in-delay-2">
+      <a href="#products" class="btn-primary" data-en="Explore the TEOS stack →" data-ar="استكشف منظومة TEOS ←">Explore the TEOS stack →</a>
+      <a href="mailto:ayman@teosegypt.com" class="btn-ghost" data-en="Contact the Founder →" data-ar="تواصل مع المؤسس ←">Contact the Founder →</a>
+    </div>
+    <div class="hero-ticker" aria-hidden="true">
+      <div class="hero-ticker-inner">
+        <span class="ticker-dot">◆</span> <span>Sovereign by design</span>
+        <span class="ticker-dot">◆</span> <span>Built in Alexandria</span>
+        <span class="ticker-dot">◆</span> <span>Registered Member · Claude Partner Network</span>
+        
+        <span class="ticker-dot">◆</span> <span>Built for institutions worldwide</span>
+        <span class="ticker-dot">◆</span> <span>Law over Code</span>
+        <span class="ticker-dot">◆</span> <span>Sovereign by design</span>
+        <span class="ticker-dot">◆</span> <span>Built in Alexandria</span>
+        <span class="ticker-dot">◆</span> <span>Registered Member · Claude Partner Network</span>
+        
+        <span class="ticker-dot">◆</span> <span>Built for institutions worldwide</span>
+        <span class="ticker-dot">◆</span> <span>Law over Code</span>
+      </div>
+    </div>
   </div>
 </section>
-<section id="products">
+
+<!-- TRUST BADGES -->
+<section class="trust-section" aria-labelledby="trust-badges-heading" style="padding:3rem 0;border-bottom:1px solid var(--border);">
   <div class="container">
-    <div class="section-label" data-en="The TEOS Stack" data-ar="حزمة TEOS">The TEOS Stack</div>
-    <h2 class="fade-in"><span data-en="Production systems for <em>institutional buyers.</em>" data-ar="أنظمة إنتاجية <em>للمشترين المؤسسيين.</em>">Production systems for <em>institutional buyers.</em></span></h2>
+    <div class="trust-grid" style="margin-top:0;border:none;background:none;grid-template-columns:repeat(4,1fr);">
+      <div class="trust-card" style="text-align:center;padding:1.5rem;">
+        <div style="font-size:1.4rem;margin-bottom:0.5rem;">🛡</div>
+        <div style="font-family:var(--mono);font-size:0.68rem;letter-spacing:0.1em;text-transform:uppercase;color:var(--teal);">Claude Partner Network</div>
+        <div style="font-size:0.82rem;color:var(--text-dim);margin-top:0.3rem;">Registered Member</div>
+      </div>
+      <div class="trust-card" style="text-align:center;padding:1.5rem;">
+        <div style="font-size:1.4rem;margin-bottom:0.5rem;">🏰</div>
+        <div style="font-family:var(--mono);font-size:0.68rem;letter-spacing:0.1em;text-transform:uppercase;color:var(--teal);">Sovereign AI</div>
+        <div style="font-size:0.82rem;color:var(--text-dim);margin-top:0.3rem;">Infrastructure</div>
+      </div>
+      <div class="trust-card" style="text-align:center;padding:1.5rem;">
+        <div style="font-size:1.4rem;margin-bottom:0.5rem;">🌍</div>
+        <div style="font-family:var(--mono);font-size:0.68rem;letter-spacing:0.1em;text-transform:uppercase;color:var(--teal);">MENA &amp; Africa</div>
+        <div style="font-size:0.82rem;color:var(--text-dim);margin-top:0.3rem;">Focused</div>
+      </div>
+      <div class="trust-card" style="text-align:center;padding:1.5rem;">
+        <div style="font-size:1.4rem;margin-bottom:0.5rem;">🏛</div>
+        <div style="font-family:var(--mono);font-size:0.68rem;letter-spacing:0.1em;text-transform:uppercase;color:var(--teal);">Enterprise &amp; Government</div>
+        <div style="font-size:0.82rem;color:var(--text-dim);margin-top:0.3rem;">Ready</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- PRODUCTS -->
+<section id="products" aria-labelledby="products-heading">
+  <div class="container">
+    <div class="section-label" data-en="Featured Products" data-ar="المنتجات المميزة">Featured Products</div>
+    <h2 id="products-heading" class="fade-in">
+      <span data-en="Production systems for <em>institutional buyers.</em>" data-ar="أنظمة جاهزة للإنتاج <em>للمشترين المؤسسيين.</em>">Production systems for <em>institutional buyers.</em></span>
+    </h2>
     <div class="products-grid">
       <div class="product-card fade-in">
-        <div class="product-meta"><span class="product-num">01 / Security</span><span class="product-status status-live" data-en="Live" data-ar="مباشر">Live</span></div>
-        <div class="product-category" data-en="Pre-execution AI defense" data-ar="دفاع الذكاء الاصطناعي قبل التنفيذ">Pre-execution AI defense</div>
+        <div class="product-meta">
+          <span class="product-num">01 / Security</span>
+          <span class="product-status status-live" data-en="Available" data-ar="متاح">Available</span>
+          
+        </div>
+        <div class="product-category" data-en="AI Execution Firewall" data-ar="جدار حماية تنفيذ الذكاء الاصطناعي">AI Execution Firewall</div>
         <h3>TEOS <em>Sentinel Shield</em></h3>
-        <p data-en="A Telegram-native AI security gateway that scans code, dependencies, and CI/CD pipelines for risk before they run. Returns BLOCK/WARN/ALLOW verdicts with risk scores across three engines and 25 named MCP rules." data-ar="بوابة أمان ذكاء اصطناعي أصلية على تيليجرام تفحص الكود والتبعيات وخطوط CI/CD بحثاً عن المخاطر قبل تشغيلها.">A Telegram-native AI security gateway that scans code, dependencies, and CI/CD pipelines for risk before they run. Returns BLOCK/WARN/ALLOW verdicts with risk scores across three engines and 25 named MCP rules.</p>
-        <a href="https://sentinel.teosegypt.com" class="product-link" target="_blank" data-en="Visit Sentinel →" data-ar="زيارة Sentinel ←">Visit Sentinel →</a>
+        <p data-en="Pre-execution AI security gateway enforcing 25 deterministic rules across three scan engines. Scans code, dependencies, and CI/CD pipelines before they run. Returns BLOCK/WARN/ALLOW verdicts with structured risk scores. Available today — GA launch." data-ar="بوّابة أمن ذكاء اصطناعي قبل التنفيذ تنفذ 25 قاعدة حاسمة عبر ثلاثة محركات فحص. تفحص الشيفرة والاعتمادات وخطوط CI/CD قبل تشغيلها. تُعيد قرارات BLOCK/WARN/ALLOW مع درجات مخاطرة منظمة. متاح اليوم — إطلاق رسمي.">Pre-execution AI security gateway enforcing 25 deterministic rules across three scan engines. Scans code, dependencies, and CI/CD pipelines before they run. Returns BLOCK/WARN/ALLOW verdicts with structured risk scores. Available today — GA launch.</p>
+        <a href="https://sentinel.teosegypt.com" class="product-link" target="_blank" rel="noopener" data-en="Visit Sentinel →" data-ar="زر سنتينل ←">Visit Sentinel →</a>
+      </div>
+      <div class="product-card fade-in fade-in-delay-1">
+        <div class="product-meta">
+          <span class="product-num">02 / Intelligence</span>
+          <span class="product-status status-live" data-en="In Development" data-ar="قيد التطوير">In Development</span>
+        </div>
+        <div class="product-category" data-en="Sovereign Multi-Agent Intelligence Platform" data-ar="منصة ذكاء متعدد الوكلاء السيادية">Sovereign Multi-Agent Intelligence Platform</div>
+        <h3>TEOS <em>Superintelligence</em></h3>
+        <p data-en="Sovereign multi-agent AI orchestration platform built on Claude. Combines deterministic safety enforcement, advanced reasoning chains, persistent memory, and tool orchestration into a unified sovereign AI stack for MENA government and enterprise deployments." data-ar="منصة تنسيق ذكاء اصطناعي متعدد الوكلاء السيادية مبنية على Claude. تجمع بين إنفاذ السلامة المتقدم وسلاسل الاستدامة والذاكرة الدائمة وتنسيق الأدوات.">Sovereign multi-agent AI orchestration platform built on Claude. Combines deterministic safety enforcement, advanced reasoning chains, persistent memory, and tool orchestration into a unified sovereign AI stack for MENA government and enterprise deployments.</p>
+        <a href="#contact" class="product-link" target="_blank" rel="noopener" data-en="View repository →" data-ar="عرض المستودع ←">View repository →</a>
       </div>
       <div class="product-card fade-in">
-        <div class="product-meta"><span class="product-num">02 / Intelligence</span><span class="product-status status-live" data-en="Live" data-ar="مباشر">Live</span></div>
-        <div class="product-category" data-en="AI content generation platform" data-ar="منصة توليد المحتوى بالذكاء الاصطناعي">AI content generation platform</div>
+        <div class="product-meta">
+          <span class="product-num">03 / AI Runtime</span>
+          <span class="product-status status-live" data-en="In Development" data-ar="قيد التطوير">In Development</span>
+        </div>
+        <div class="product-category" data-en="Enterprise AI Runtime" data-ar="بيئة تشغيل ذكاء اصطناعي مؤسسية">Enterprise AI Runtime</div>
         <h3>TEOS <em>AI Engine</em></h3>
-        <p data-en="AI-powered SaaS platform generating high-impact content for X, Facebook, Instagram, and LinkedIn. Built for founders and agencies worldwide. Multilingual (Arabic / English / Indonesian), Claude-native." data-ar="منصة SaaS مدعومة بالذكاء الاصطناعي لتوليد محتوى عالي التأثير. مبنية للمؤسسين والوكالات حول العالم.">AI-powered SaaS platform generating high-impact content for X, Facebook, Instagram, and LinkedIn. Built for founders and agencies worldwide. Multilingual (Arabic / English / Indonesian), Claude-native.</p>
-        <a href="#contact" class="product-link" data-en="Request access →" data-ar="طلب الوصول ←">Request access →</a>
+        <p data-en="Enterprise-grade AI runtime for content generation, document processing, and autonomous agent orchestration. Multilingual (Arabic / English / Indonesian), Claude-native, payment-ready. Powers the intelligence layer across the entire TEOS stack." data-ar="بيئة تشغيل ذكاء اصطناعي على مستوى المؤسسات لتوليد المحتوى ومعالجة المستندات وتنسيق الوكلاء المستقلين. متعددة اللغات ومتكاملة مع Claude وجاهزة للدفع.">Enterprise-grade AI runtime for content generation, document processing, and autonomous agent orchestration. Multilingual (Arabic / English / Indonesian), Claude-native, payment-ready. Powers the intelligence layer across the entire TEOS stack.</p>
+        <a href="#contact" class="product-link" data-en="Request access →" data-ar="اطلب الوصول ←">Request access →</a>
+      </div>
+      <div class="product-card fade-in fade-in-delay-1">
+        <div class="product-meta">
+          <span class="product-num">04 / Healthcare</span>
+          <span class="product-status status-live" data-en="In Development" data-ar="قيد التطوير">In Development</span>
+        </div>
+        <div class="product-category" data-en="Digital Health Infrastructure" data-ar="بنية تحتية رقمية للصحة">Digital Health Infrastructure</div>
+        <h3>UnityCare <em>Platform</em></h3>
+        <p data-en="Self-hosted healthcare backend for hospitals and government health ministries. Patient management, scheduling, telemedicine orchestration, clinical decision support. HIPAA-aligned, audited, capability-tagged. Designed for sovereign deployment in MENA and Africa." data-ar="خلفية رعاية صحية ذاتية الاستضافة للمستشفيات ووزارات الصحة الحكومية. إدارة المرضى والجدولة وتنسيق الطب عن بُعد ودعم القرار السريري. متوافق مع HIPAA ومُدقَّق.">Self-hosted healthcare backend for hospitals and government health ministries. Patient management, scheduling, telemedicine orchestration, clinical decision support. HIPAA-aligned, audited, capability-tagged. Designed for sovereign deployment in MENA and Africa.</p>
+        <a href="https://health.elmahrosa.org" class="product-link" target="_blank" rel="noopener" data-en="View repository →" data-ar="عرض المستودع ←">View repository →</a>
       </div>
       <div class="product-card fade-in">
-        <div class="product-meta"><span class="product-num">03 / Healthcare</span><span class="product-status status-pilot" data-en="Pilot" data-ar="تجريبي">Pilot</span></div>
-        <div class="product-category" data-en="Self-hosted clinical backend" data-ar="خلفية سريرية ذاتية الاستضافة">Self-hosted clinical backend</div>
-        <h3>UCH <em>Sovereign Core</em></h3>
-        <p data-en="Hospital Management System with telemedicine, blockchain audit, and institutional deployment support. Self-hosted, capability-tagged, built for government health ministries and private hospital groups globally." data-ar="نظام إدارة مستشفيات مع خدمة التطبيب عن بُعد ومراجعة البلوكشين. ذاتي الاستضافة، مبني لوزارات الصحة ومجموعات المستشفيات.">Hospital Management System with telemedicine, blockchain audit, and institutional deployment support. Self-hosted, capability-tagged, built for government health ministries and private hospital groups globally.</p>
-        <a href="#contact" class="product-link" data-en="Institutional inquiries →" data-ar="استفسارات مؤسسية ←">Institutional inquiries →</a>
+        <div class="product-meta">
+          <span class="product-num">05 / Risk Assessment</span>
+          <span class="product-status status-live" data-en="In Development" data-ar="قيد التطوير">In Development</span>
+        </div>
+        <div class="product-category" data-en="AI Code Risk Assessment Engine" data-ar="محرك تقييم مخاطر الشيفرة">AI Code Risk Assessment Engine</div>
+        <h3>Agent Code <em>Risk MCP</em></h3>
+        <p data-en="Deterministic MCP server for execution-time code risk gating of autonomous AI agents. Scans code, configs, and shell commands before execution. Returns ALLOW or BLOCK with structured risk scores. Open-source, auditable, deployable anywhere." data-ar="خادم MCP حاسم لتقييم مخاطر الشيفرة أثناء التنفيذ للوكلاء المستقلين. يفحص الشيفرة والتكوينات وأوامر Shell قبل التنفيذ. يُعيد ALLOW أو BLOCK مع درجات مخاطرة منظمة.">Deterministic MCP server for execution-time code risk gating of autonomous AI agents. Scans code, configs, and shell commands before execution. Returns ALLOW or BLOCK with structured risk scores. Open-source, auditable, deployable anywhere.</p>
+        <a href="#contact" class="product-link" target="_blank" rel="noopener" data-en="View repository →" data-ar="عرض المستودع ←">View repository →</a>
       </div>
-      <div class="product-card fade-in">
-        <div class="product-meta"><span class="product-num">04 / Compliance</span><span class="product-status status-live" data-en="Live" data-ar="مباشر">Live</span></div>
-        <div class="product-category" data-en="Regulated web ingestion" data-ar="استيعاب الويب المنظم">Regulated web ingestion</div>
+      <div class="product-card fade-in fade-in-delay-1">
+        <div class="product-meta">
+          <span class="product-num">06 / Compliance</span>
+          <span class="product-status status-live" data-en="In Development" data-ar="قيد التطوير">In Development</span>
+        </div>
+        <div class="product-category" data-en="Regulatory Intelligence Crawler" data-ar="زاحف الاستخبارات التنظيمية">Regulatory Intelligence Crawler</div>
         <h3>TEOS <em>Comply-Crawl</em></h3>
-        <p data-en="A Python/FastAPI compliance scraping API with PII scrubbing, SSRF protection, robots.txt compliance, and credit billing. For legal, compliance, and research teams in any regulated jurisdiction worldwide." data-ar="واجهة برمجية Python/FastAPI للامتثال مع تنظيف PII وحماية SSRF وفوترة الائتمان.">A Python/FastAPI compliance scraping API with PII scrubbing, SSRF protection, robots.txt compliance, and credit billing. For legal, compliance, and research teams in any regulated jurisdiction worldwide.</p>
-        <a href="#contact" class="product-link" data-en="Read the docs →" data-ar="قراءة التوثيق ←">Read the docs →</a>
+        <p data-en="Government compliance crawler for regulatory intelligence and capability tagging. Continuously maps regulatory changes to enterprise capabilities, keeping compliance evidence current." data-ar="زاحف الامتثال الحكومي للاستخبارات التنظيمية ووصف القدرات. يرصد التغييرات التنظيمية باستمرار ويربطها بقدرات المؤسسة.">Government compliance crawler for regulatory intelligence and capability tagging. Continuously maps regulatory changes to enterprise capabilities, keeping compliance evidence current.</p>
+        <a href="#contact" class="product-link" data-en="Request access →" data-ar="اطلب الوصول ←">Request access →</a>
       </div>
     </div>
   </div>
 </section>
-<section id="approach" style="background:linear-gradient(180deg,transparent,rgba(212,168,65,0.025),transparent);">
+
+
+
+<!-- PRODUCTION DOMAINS -->
+<section id="domains" aria-labelledby="domains-heading">
+  <div class="container">
+    <div class="section-label" data-en="Production Domains" data-ar="نطاقات الإنتاج">Production Domains</div>
+    <h2 id="domains-heading" class="fade-in">
+      <span data-en="A connected <em>production footprint.</em>" data-ar="بنية إنتاجية <em>مترابطة.</em>">A connected <em>production footprint.</em></span>
+    </h2>
+    <div class="domain-summary">
+      <div class="domain-group">
+        <h3 data-en="Registered domains" data-ar="النطاقات المسجلة">Registered domains</h3>
+        <ul class="domain-list">
+          <li><a href="https://elmahrosa.org" target="_blank" rel="noopener noreferrer">elmahrosa.org ↗</a></li>
+          <li><a href="https://teosegypt.com" target="_blank" rel="noopener noreferrer">teosegypt.com ↗</a></li>
+        </ul>
+      </div>
+      <div class="domain-group">
+        <h3 data-en="Product production endpoints" data-ar="نقاط وصول المنتجات في بيئة الإنتاج">Product production endpoints</h3>
+        <ul class="domain-list">
+          <li><span>Sentinel</span><a href="https://sentinel.teosegypt.com" target="_blank" rel="noopener noreferrer">sentinel.teosegypt.com ↗</a></li>
+          <li><span>UnityCare</span><a href="https://health.elmahrosa.org" target="_blank" rel="noopener noreferrer">health.elmahrosa.org ↗</a></li>
+          <li><span>CPN</span><a href="https://cpn.elmahrosa.org" target="_blank" rel="noopener noreferrer">cpn.elmahrosa.org ↗</a></li>
+          <li><span>Hackathon</span><a href="https://hackathon.elmahrosa.org" target="_blank" rel="noopener noreferrer">hackathon.elmahrosa.org ↗</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="domain-group domain-all">
+      <h3 data-en="Verified subdomains (20)" data-ar="النطاقات الفرعية المعتمدة (٢٠)">Verified subdomains (20)</h3>
+      <ul class="domain-list domain-grid">
+        <li><a href="https://academy.elmahrosa.org" target="_blank" rel="noopener noreferrer">academy.elmahrosa.org ↗</a></li>
+        <li><a href="https://api.elmahrosa.org" target="_blank" rel="noopener noreferrer">api.elmahrosa.org ↗</a></li>
+        <li><a href="https://app.teosegypt.com" target="_blank" rel="noopener noreferrer">app.teosegypt.com ↗</a></li>
+        <li><a href="https://ask.teosegypt.com" target="_blank" rel="noopener noreferrer">ask.teosegypt.com ↗</a></li>
+        <li><a href="https://ayman.elmahrosa.org" target="_blank" rel="noopener noreferrer">ayman.elmahrosa.org ↗</a></li>
+        <li><a href="https://cpn.elmahrosa.org" target="_blank" rel="noopener noreferrer">cpn.elmahrosa.org ↗</a></li>
+        <li><a href="https://dealmaker.elmahrosa.org" target="_blank" rel="noopener noreferrer">dealmaker.elmahrosa.org ↗</a></li>
+        <li><a href="https://desktop.teosegypt.com" target="_blank" rel="noopener noreferrer">desktop.teosegypt.com ↗</a></li>
+        <li><a href="https://developers.elmahrosa.org" target="_blank" rel="noopener noreferrer">developers.elmahrosa.org ↗</a></li>
+        <li><a href="https://egd2026.elmahrosa.org" target="_blank" rel="noopener noreferrer">egd2026.elmahrosa.org ↗</a></li>
+        <li><a href="https://gov.teosegypt.com" target="_blank" rel="noopener noreferrer">gov.teosegypt.com ↗</a></li>
+        <li><a href="https://hackathon.elmahrosa.org" target="_blank" rel="noopener noreferrer">hackathon.elmahrosa.org ↗</a></li>
+        <li><a href="https://health.elmahrosa.org" target="_blank" rel="noopener noreferrer">health.elmahrosa.org ↗</a></li>
+        <li><a href="https://hola.teosegypt.com" target="_blank" rel="noopener noreferrer">hola.teosegypt.com ↗</a></li>
+        <li><a href="https://sentinel.teosegypt.com" target="_blank" rel="noopener noreferrer">sentinel.teosegypt.com ↗</a></li>
+        <li><a href="https://teos.elmahrosa.org" target="_blank" rel="noopener noreferrer">teos.elmahrosa.org ↗</a></li>
+        <li><a href="https://teosai.elmahrosa.org" target="_blank" rel="noopener noreferrer">teosai.elmahrosa.org ↗</a></li>
+        <li><a href="https://teoson.elmahrosa.org" target="_blank" rel="noopener noreferrer">teoson.elmahrosa.org ↗</a></li>
+        <li><a href="https://vap.teosegypt.com" target="_blank" rel="noopener noreferrer">vap.teosegypt.com ↗</a></li>
+        <li><a href="https://web4.elmahrosa.org" target="_blank" rel="noopener noreferrer">web4.elmahrosa.org ↗</a></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- TRUSTED INFRASTRUCTURE PRINCIPLES -->
+<section class="trust-section" aria-labelledby="trust-heading">
+  <div class="container">
+    <div class="section-label" data-en="Trusted Infrastructure Principles" data-ar="مبادئ البنية التحتية الموثوقة">Trusted Infrastructure Principles</div>
+    <h2 id="trust-heading" class="fade-in">
+      <span data-en="Built for institutional <em>procurement review.</em>" data-ar="مبنية لمراجعة <em>المشتريات المؤسسية.</em>">Built for institutional <em>procurement review.</em></span>
+    </h2>
+    <div class="trust-grid">
+      <div class="trust-card fade-in">
+        <div class="trust-card-icon">§01</div>
+        <h4 data-en="Sovereign by Design" data-ar="سيادية بالتصميم">Sovereign by Design</h4>
+        <p data-en="Our architecture prioritizes customer control, clear data boundaries, and deployment choices appropriate to each engagement." data-ar="بيانات العميل واعتماداته وشيفرته لا تغادر محيط العميل أبدًا. ذاتي الاستضافة افتراضيًا.">Our architecture prioritizes customer control, clear data boundaries, and deployment choices appropriate to each engagement.</p>
+        <a href="#approach" data-en="Read principle →" data-ar="اقرأ المبدأ ←">Read principle →</a>
+      </div>
+      <div class="trust-card fade-in fade-in-delay-1">
+        <div class="trust-card-icon">§02</div>
+        <h4 data-en="Full Auditability" data-ar="قابلية التدقيق الكاملة">Full Auditability</h4>
+        <p data-en="Auditability and traceability are design requirements. The specific evidence, logging, and review controls are defined and verified for each product and deployment." data-ar="كل قرار ذكاء اصطناعي مُسجَّل ومُؤرَّخ وقابل للتفسير. يمكن للعملاء تدقيق كل قرار تتخذه منصة TEOS.">Auditability and traceability are design requirements. The specific evidence, logging, and review controls are defined and verified for each product and deployment.</p>
+        <a href="#approach" data-en="Read principle →" data-ar="اقرأ المبدأ ←">Read principle →</a>
+      </div>
+      <div class="trust-card fade-in fade-in-delay-2">
+        <div class="trust-card-icon">§03</div>
+        <h4 data-en="Self-Hosted Capability" data-ar="القدرة على الاستضافة الذاتية">Self-Hosted Capability</h4>
+        <p data-en="Deployment options are product-specific and are assessed against the customer's infrastructure, security, and regulatory requirements." data-ar="يمكن نشر جميع منتجات منصة TEOS داخل البنية التحتية الخاصة بالعميل — محليًا أو سحابة خاصة أو بيئات معزولة.">Deployment options are product-specific and are assessed against the customer's infrastructure, security, and regulatory requirements.</p>
+        <a href="#approach" data-en="Read principle →" data-ar="اقرأ المبدأ ←">Read principle →</a>
+      </div>
+      <div class="trust-card fade-in">
+        <div class="trust-card-icon">§04</div>
+        <h4 data-en="Institutional Compliance" data-ar="الامتثال المؤسسي">Institutional Compliance</h4>
+        <p data-en="Built for the regulatory environments of MENA and East Africa. All capability claims are tagged VERIFIED, PROBABLE, INFERRED, or SPECULATIVE — never overclaimed." data-ar="مبنية للبيئات التنظيمية في الشرق الأوسط وشرق أفريقيا. جميع ادعاءات القدرات مُصنَّفة بصدق.">Built for the regulatory environments of MENA and East Africa. All capability claims tagged VERIFIED, PROBABLE, INFERRED, or SPECULATIVE — never overclaimed.</p>
+        <a href="#approach" data-en="Read principle →" data-ar="اقرأ المبدأ ←">Read principle →</a>
+      </div>
+      <div class="trust-card fade-in fade-in-delay-1">
+        <div class="trust-card-icon">§05</div>
+        <h4 data-en="AI Risk Governance" data-ar="حوكمة مخاطر الذكاء الاصطناعي">AI Risk Governance</h4>
+        <p data-en="TEOS Sentinel Shield is designed to assess code and tool risks before execution and return structured policy verdicts. Product capabilities are documented separately." data-ar="ينفذ TEOS سنتينل شيلد تقييم مخاطر قبل التنفيذ قبل أن يتخذ أي وكيل ذكاء اصطناعي أي إجراء.">TEOS Sentinel Shield is designed to assess code and tool risks before execution and return structured policy verdicts. Product capabilities are documented separately.</p>
+        <a href="#approach" data-en="Read principle →" data-ar="اقرأ المبدأ ←">Read principle →</a>
+      </div>
+      <div class="trust-card fade-in fade-in-delay-2">
+        <div class="trust-card-icon">§06</div>
+        <h4 data-en="Human Oversight Policy" data-ar="سياسة الإشراف البشري">Human Oversight Policy</h4>
+        <p data-en="Human accountability remains central to system design. Automation must operate within applicable law, policy, and approved human oversight." data-ar="تتقيد استقلالية الذكاء الاصطناعي بنقاط مراجعة بشرية عند كل منعطف حرج. أنظمتنا تستشير؛ البشر يقررون. القانون فوق الشيفرة.">Human accountability remains central to system design. Automation must operate within applicable law, policy, and approved human oversight.</p>
+        <a href="#approach" data-en="Read principle →" data-ar="اقرأ المبدأ ←">Read principle →</a>
+      </div>
+    </div>
+  </div></section>
+
+<!-- APPROACH -->
+<section id="approach" style="background: linear-gradient(180deg, transparent, rgba(96,175,147,0.03), transparent);" aria-labelledby="approach-heading">
   <div class="container">
     <div class="section-label" data-en="Operating Principles" data-ar="مبادئ التشغيل">Operating Principles</div>
-    <h2 class="fade-in"><span data-en="Three commitments that shape <em>every line of code.</em>" data-ar="ثلاثة التزامات تشكّل <em>كل سطر كود.</em>">Three commitments that shape <em>every line of code.</em></span></h2>
+    <h2 id="approach-heading" class="fade-in">
+      <span data-en="Three commitments that shape <em>every line of code.</em>" data-ar="ثلاثة التزامات تُشكِّل <em>كل سطر من الشيفرة.</em>">Three commitments that shape <em>every line of code.</em></span>
+    </h2>
     <div class="principles-grid">
-      <div class="principle fade-in"><div class="principle-index">i.</div><h4 data-en="Sovereign by design" data-ar="سيادي بالتصميم">Sovereign by design</h4><p data-en="Customer data, code, and credentials stay within the customer's perimeter. We build self-hosted by default and pull only what is strictly required. Law over code, in that order." data-ar="تبقى بيانات العميل والكود داخل محيط العميل. نبني بالاستضافة الذاتية افتراضياً. القانون فوق الكود.">Customer data, code, and credentials stay within the customer's perimeter. We build self-hosted by default and pull only what is strictly required. Law over code, in that order.</p></div>
-      <div class="principle fade-in"><div class="principle-index">ii.</div><h4 data-en="Built for institutions" data-ar="مبني للمؤسسات">Built for institutions</h4><p data-en="Our buyers are ministries, hospitals, banks, and enterprises — anywhere on earth. We tag every capability claim as verified, probable, inferred, or speculative. Honest disclosure is commercially stronger with serious buyers." data-ar="مشترونا هم الوزارات والمستشفيات والبنوك والمؤسسات — في أي مكان على الأرض.">Our buyers are ministries, hospitals, banks, and enterprises — anywhere on earth. We tag every capability claim as <em style="font-style:italic;color:var(--text-dim)">verified, probable, inferred,</em> or <em style="font-style:italic;color:var(--text-dim)">speculative.</em> Honest disclosure is commercially stronger with serious buyers.</p></div>
-      <div class="principle fade-in"><div class="principle-index">iii.</div><h4 data-en="Alexandria origin. Global reach." data-ar="أصل إسكندراني. وصول عالمي.">Alexandria origin. Global reach.</h4><p data-en="Built in Alexandria. Written in English, Arabic, and Indonesian. Deployed for institutional buyers from Cairo to Riyadh, Nairobi to Jakarta, London to Singapore." data-ar="مبني في الإسكندرية. مكتوب بالإنجليزية والعربية والإندونيسية. منتشر من القاهرة إلى الرياض، ومن نيروبي إلى جاكرتا.">Built in Alexandria. Written in English, Arabic, and Indonesian. Deployed for institutional buyers from Cairo to Riyadh, Nairobi to Jakarta, London to Singapore.</p></div>
+      <div class="principle fade-in">
+        <div class="principle-index">i.</div>
+        <h4 data-en="Sovereign by design" data-ar="سيادية بالتصميم">Sovereign by design</h4>
+        <p data-en="Customer data, code, and credentials stay within the customer's perimeter. We build self-hosted by default and pull only what is strictly required. Law over code, in that order." data-ar="تبقى بيانات العميل وشيفرته واعتماداته داخل محيط العميل. نبني بشكل ذاتي الاستضافة افتراضيًّا. القانون فوق الشيفرة.">Customer data, code, and credentials stay within the customer's perimeter. We build self-hosted by default and pull only what is strictly required. Law over code, in that order.</p>
+      </div>
+      <div class="principle fade-in fade-in-delay-1">
+        <div class="principle-index">ii.</div>
+        <h4 data-en="Built for institutions" data-ar="مبنية للمؤسسات">Built for institutions</h4>
+        <p data-en="Our buyers are ministries, hospitals, banks, and enterprises. We tag every capability claim as verified, probable, inferred, or speculative. Honest disclosure is commercially stronger with serious buyers." data-ar="مشترونا هم وزارات ومستشفيات وبنوك ومؤسسات. نُصنِّف كل ادعاء قدرة بصدق. الإفصاح الصادق أقوى تجاريًّا مع المشترين الجادين.">Our buyers are ministries, hospitals, banks, and enterprises. We tag every capability claim as <em style="font-style:italic;color:var(--text-dim)">verified, probable, inferred,</em> or <em style="font-style:italic;color:var(--text-dim)">speculative.</em> Honest disclosure is commercially stronger with serious buyers.</p>
+      </div>
+      <div class="principle fade-in fade-in-delay-2">
+        <div class="principle-index">iii.</div>
+        <h4 data-en="Alexandrian roots, global reach" data-ar="جذور إسكندرانية، وصول عالمي">Alexandrian roots, global reach</h4>
+        <p data-en="Built in Alexandria, designed for institutional buyers from Cairo to Riyadh, Nairobi to Jakarta to Berlin. The engineering bar is global; our operational fluency in MENA and East Africa is the depth that travels with us everywhere." data-ar="بُنيت في الإسكندرية، ومصممة لمشترين مؤسسيين من القاهرة إلى الرياض ومن نيروبي إلى جاكرتا إلى برلين.">Built in Alexandria, designed for institutional buyers from Cairo to Riyadh, Nairobi to Jakarta to Berlin. The engineering bar is global; our operational fluency in MENA is the depth that travels with us everywhere.</p>
+      </div>
     </div>
   </div>
 </section>
-<section id="partner">
+
+<!-- PARTNER -->
+<section id="partner" aria-labelledby="partner-heading">
   <div class="container">
     <div class="section-label" data-en="Claude Partner Network" data-ar="شبكة شركاء كلود">Claude Partner Network</div>
     <div class="partner-block fade-in">
       <div>
-        <h2 style="margin-bottom:1.5rem;"><span data-en="Member of the <em>Claude Partner Network</em>." data-ar="عضو في <em>شبكة شركاء كلود</em>.">Member of the <em>Claude Partner Network</em>.</span></h2>
-        <p style="color:var(--text-dim);font-size:0.95rem;line-height:1.8;" data-en="Elmahrosa International is part of Anthropic's official Claude Partner Network — the program for organizations helping enterprises globally adopt Claude. We bring frontier AI to public-sector and enterprise buyers worldwide with the training, technical depth, and co-marketing support of Anthropic behind every engagement." data-ar="المحروسة الدولية جزء من شبكة شركاء كلود الرسمية من أنثروبيك. نجلب الذكاء الاصطناعي الحدودي للقطاع العام والمشترين المؤسسيين حول العالم.">Elmahrosa International is part of Anthropic's official Claude Partner Network — the program for organizations helping enterprises globally adopt Claude. We bring frontier AI to public-sector and enterprise buyers worldwide with the training, technical depth, and co-marketing support of Anthropic behind every engagement.</p>
+        <h2 id="partner-heading" style="margin-bottom:1.5rem;">
+          <span data-en="Registered Member of the <em>Claude Partner Network</em>." data-ar="عضو في <em>شبكة شركاء كلود</em>.">Registered Member of the <em>Claude Partner Network</em>.</span>
+        </h2>
+        <p style="color:var(--text-dim);font-size:0.95rem;line-height:1.8;" data-en="Elmahrosa International is a registered member of the Claude Partner Network. Our work focuses on applying Claude and other AI technologies to practical enterprise, public-sector, and institutional workflows. Network participation is not an endorsement, certification, or guarantee of delivery by Anthropic." data-ar="المحروسة الدولية عضو مسجل في شبكة شركاء كلود. نركز على تطبيق تقنيات Claude وغيرها من تقنيات الذكاء الاصطناعي في سير العمل المؤسسي والعملي. ولا يعني التسجيل اعتمادًا أو ضمانًا من Anthropic.">Elmahrosa International is a registered member of the Claude Partner Network. Our work focuses on applying Claude and other AI technologies to practical enterprise, public-sector, and institutional workflows. Network participation is not an endorsement, certification, or guarantee of delivery by Anthropic.</p>
       </div>
       <div class="partner-stats">
-        <div class="stat-item"><div class="stat-number">100M<sup>+</sup></div><div class="stat-label" data-en="USD committed by Anthropic to partner network 2026" data-ar="دولار ملتزمة لشبكة الشركاء ٢٠٢٦">USD committed by Anthropic to partner network 2026</div></div>
-        <div class="stat-item"><div class="stat-number">04</div><div class="stat-label" data-en="Claude certifications held by core team" data-ar="شهادات كلود يحملها الفريق الأساسي">Claude certifications held by core team</div></div>
-        <div class="stat-item"><div class="stat-number">81</div><div class="stat-label" data-en="Active repositories across the TEOS stack" data-ar="مستودعاً نشطاً عبر حزمة TEOS">Active repositories across the TEOS stack</div></div>
-        <div class="stat-item"><div class="stat-number">75<sup>+</sup></div><div class="stat-label" data-en="Nations reached across 6 continents" data-ar="دولة عبر ٦ قارات">Nations reached across 6 continents</div></div>
+        <div class="stat-item"><div class="stat-number">CPN</div><div class="stat-label" data-en="Registered Member · Claude Partner Network" data-ar="عضو مسجل · شبكة شركاء Claude">Registered Member · Claude Partner Network</div></div>
+        <div class="stat-item"><div class="stat-number">10/10</div><div class="stat-label" data-en="Claude Code Partner Badge learning path completed" data-ar="إكمال المسار التعليمي لشارة Claude Code للشركاء">Claude Code Partner Badge learning path completed</div></div>
+        <div class="stat-item"><div class="stat-number">8</div><div class="stat-label" data-en="Skilljar certificate verification links supplied" data-ar="روابط التحقق من شهادات Skilljar المقدمة">Skilljar certificate verification links supplied</div></div>
+        <div class="stat-item"><div class="stat-number">31/34</div><div class="stat-label" data-en="Claude Code Partner Badge assessment score" data-ar="نتيجة تقييم شارة Claude Code للشركاء">Claude Code Partner Badge assessment score</div></div>
+      </div>
+      <div class="credential-records" aria-label="Ayman Seif's Anthropic and Skilljar learning credentials">
+        <div class="credential-heading">
+          <h3 data-en="Individual learning &amp; credentials" data-ar="التعلم والشهادات الفردية">Individual learning &amp; credentials</h3>
+          <p data-en="These learning records and credentials belong to Ayman Seif. They are separate from Elmahrosa International's organizational Claude Partner Network membership." data-ar="تخص سجلات التعلم والشهادات هذه أيمن سيف بصفته الفردية، وهي منفصلة عن عضوية المحروسة الدولية المؤسسية في شبكة شركاء Claude.">These learning records and credentials belong to Ayman Seif. They are separate from Elmahrosa International's organizational Claude Partner Network membership.</p>
+        </div>
+        <div class="credential-feature">
+          <div>
+            <strong data-en="Claude Partner Badge: Claude Code" data-ar="شارة شركاء Claude Code">Claude Partner Badge: Claude Code</strong>
+            <span data-en="Learning path completed · 10 of 10 courses · 9 July 2026" data-ar="اكتمل المسار التعليمي · ١٠ من ١٠ دورات · ٩ يوليو ٢٠٢٦">Learning path completed · 10 of 10 courses · 9 July 2026</span>
+          </div>
+          <a href="https://www.credly.com/badges/f14c9ae0-c594-4cf8-af37-398545f5b75f/" target="_blank" rel="noopener noreferrer" data-en="View Credly badge ↗" data-ar="عرض شارة Credly ↗">View Credly badge ↗</a>
+        </div>
+        <div class="credential-feature">
+          <div>
+            <strong data-en="Claude Code Partner Badge Assessment" data-ar="تقييم شارة شركاء Claude Code">Claude Code Partner Badge Assessment</strong>
+            <span data-en="Passed · 31/34 · 9 July 2026" data-ar="ناجح · ٣١ من ٣٤ · ٩ يوليو ٢٠٢٦">Passed · 31/34 · 9 July 2026</span>
+          </div>
+          <span class="credential-status" data-en="Passed" data-ar="ناجح">Passed</span>
+        </div>
+        <div class="credential-feature">
+          <div>
+            <strong data-en="Claude Code Partner Badge Capstone" data-ar="المشروع الختامي لشارة شركاء Claude Code">Claude Code Partner Badge Capstone</strong>
+            <span data-en="Completed · 9 July 2026" data-ar="مكتمل · ٩ يوليو ٢٠٢٦">Completed · 9 July 2026</span>
+          </div>
+          <span class="credential-status" data-en="Completed" data-ar="مكتمل">Completed</span>
+        </div>
+        <h4 class="credential-subheading" data-en="Skilljar certificate verification links" data-ar="روابط التحقق من شهادات Skilljar">Skilljar certificate verification links</h4>
+        <p class="credential-note" data-en="Eight Skilljar verification URLs were supplied. The profile screenshot shows nine registrations with a “View certificate” link, so one certificate URL is still missing. The links below are kept in the order supplied and are not assigned to course titles because the verification pages could not be independently read." data-ar="تم تقديم ثمانية روابط للتحقق من Skilljar. وتُظهر صورة الملف تسعة تسجيلات تحتوي على رابط «عرض الشهادة»، لذلك لا يزال رابط شهادة واحد مفقودًا. أُدرجت الروابط أدناه بالترتيب الذي قُدمت به دون نسبتها إلى أسماء دورات، لتعذر قراءة صفحات التحقق بشكل مستقل.">Eight Skilljar verification URLs were supplied. The profile screenshot shows nine registrations with a “View certificate” link, so one certificate URL is still missing. The links below are kept in the order supplied and are not assigned to course titles because the verification pages could not be independently read.</p>
+        <ul class="credential-list">
+          <li><a href="https://verify.skilljar.com/c/jbe6s28uc7qb" target="_blank" rel="noopener noreferrer">Skilljar certificate 01 <span>↗</span></a></li>
+          <li><a href="https://verify.skilljar.com/c/gn99mpm8pbxk" target="_blank" rel="noopener noreferrer">Skilljar certificate 02 <span>↗</span></a></li>
+          <li><a href="https://verify.skilljar.com/c/gh2xqtymd7hy" target="_blank" rel="noopener noreferrer">Skilljar certificate 03 <span>↗</span></a></li>
+          <li><a href="https://verify.skilljar.com/c/2k4wupjm9sgk" target="_blank" rel="noopener noreferrer">Skilljar certificate 04 <span>↗</span></a></li>
+          <li><a href="https://verify.skilljar.com/c/cwbt3teo7hdv" target="_blank" rel="noopener noreferrer">Skilljar certificate 05 <span>↗</span></a></li>
+          <li><a href="https://verify.skilljar.com/c/9mfdvwq7ff3z" target="_blank" rel="noopener noreferrer">Skilljar certificate 06 <span>↗</span></a></li>
+          <li><a href="https://verify.skilljar.com/c/axm4gj438h33" target="_blank" rel="noopener noreferrer">Skilljar certificate 07 <span>↗</span></a></li>
+          <li><a href="https://verify.skilljar.com/c/tfd7ohznnizv" target="_blank" rel="noopener noreferrer">Skilljar certificate 08 <span>↗</span></a></li>
+        </ul>
+        <p class="credential-note" data-en="Other completed Skilljar registrations shown in the profile include Administration and Measurement, Claude Security, Configuration and Customization, Delivery Methodology, Deployment Architecture, Extensibility, Installation and Environments, Product Foundations, Security and Governance, and Claude Partner Network Connect episodes. AI Fluency for Builders (2/10 lessons) and Partner Basecamp (1/8 lessons) are in progress." data-ar="تشمل التسجيلات المكتملة الأخرى الظاهرة في الملف: Administration and Measurement وClaude Security وConfiguration and Customization وDelivery Methodology وDeployment Architecture وExtensibility وInstallation and Environments وProduct Foundations وSecurity and Governance وحلقات Claude Partner Network Connect. ولا يزال AI Fluency for Builders قيد التقدم (٢ من ١٠ دروس)، وكذلك Partner Basecamp (درس واحد من ٨).">Other completed Skilljar registrations shown in the profile include Administration and Measurement, Claude Security, Configuration and Customization, Delivery Methodology, Deployment Architecture, Extensibility, Installation and Environments, Product Foundations, Security and Governance, and Claude Partner Network Connect episodes. AI Fluency for Builders (2/10 lessons) and Partner Basecamp (1/8 lessons) are in progress.</p>
       </div>
     </div>
   </div>
 </section>
-<section id="about">
+
+<!-- ABOUT -->
+<section id="about" aria-labelledby="about-heading">
   <div class="container">
     <div class="section-label" data-en="The Company" data-ar="الشركة">The Company</div>
-    <h2 class="fade-in"><span data-en="Alexandria is the origin. <em>The world is the market.</em>" data-ar="الإسكندرية هي المنشأ. <em>العالم هو السوق.</em>">Alexandria is the origin. <em>The world is the market.</em></span></h2>
+    <h2 id="about-heading" class="fade-in">
+      <span data-en="From Alexandria, <em>to the world.</em>" data-ar="من الإسكندرية، <em>إلى العالم.</em>">From Alexandria, <em>to the world.</em></span>
+    </h2>
     <div class="about-grid">
       <div class="about-text fade-in">
-        <p data-en="Elmahrosa International was <strong>founded in 2007</strong> in Alexandria as an events and production company. In <strong>2020, the company pivoted to software and AI development</strong> — launching its first technical products and establishing the engineering foundation that became the TEOS stack." data-ar="تأسست المحروسة الدولية عام <strong>٢٠٠٧</strong> في الإسكندرية كشركة فعاليات وإنتاج. في عام <strong>٢٠٢٠</strong>، تحولت إلى تطوير البرمجيات والذكاء الاصطناعي.">Elmahrosa International was <strong>founded in 2007</strong> in Alexandria as an events and production company. In <strong>2020, the company pivoted to software and AI development</strong> — launching its first technical products and establishing the engineering foundation that became the TEOS stack.</p>
-        <p data-en="The thesis is simple: the next generation of sovereign AI infrastructure would not be built only in San Francisco or London — it would be built wherever the engineering is serious and the institutional need is real. Alexandria qualifies on both counts." data-ar="الفرضية بسيطة: الجيل القادم من بنية تحتية سيادية للذكاء الاصطناعي لن يُبنى فقط في سان فرانسيسكو أو لندن.">The thesis is simple: the next generation of sovereign AI infrastructure would not be built only in San Francisco or London — it would be built wherever the engineering is serious and the institutional need is real. Alexandria qualifies on both counts.</p>
-        <p data-en="We build for governments, hospitals, ministries, and banks. Today the TEOS stack spans <strong>81 repositories</strong>, <strong>4 live products</strong>, and institutional buyers across multiple regions." data-ar="نبني للحكومات والمستشفيات والوزارات والبنوك. اليوم تمتد حزمة TEOS عبر <strong>٨١ مستودعاً</strong> و<strong>٤ منتجات مباشرة</strong> ومشترين عبر مناطق متعددة.">We build for governments, hospitals, ministries, and banks. Today the TEOS stack spans <strong>81 repositories</strong>, <strong>4 live products</strong>, and institutional buyers across multiple regions.</p>
+        <p data-en="Elmahrosa International was <strong>founded in 2007</strong> in Alexandria as an events and production company. In <strong>2020, the company pivoted to software and AI development</strong> — launching its first technical products and establishing the engineering foundation that became the TEOS stack." data-ar="تأسست المحروسة الدولية عام ٢٠٠٧ في الإسكندرية كشركة فعاليات وإنتاج. في عام ٢٠٢٠، تحولت الشركة إلى تطوير البرمجيات والذكاء الاصطناعي.">Elmahrosa International was <strong>founded in 2007</strong> in Alexandria as an events and production company. In <strong>2020, the company pivoted to software and AI development</strong> — launching its first technical products and establishing the engineering foundation that became the TEOS stack.</p>
+        <p data-en="The thesis is simple: <strong>sovereign AI infrastructure is a global category</strong>, and the next generation of it would not be built only in San Francisco or London — it would also be built where the most demanding institutional buyers actually live." data-ar="الفرضية بسيطة: البنية التحتية للذكاء الاصطناعي السيادي فئة عالمية، والجيل القادم منها لن يُبنى فقط في سان فرانسيسكو أو لندن.">The thesis is simple: <strong>sovereign AI infrastructure is a global category</strong>, and the next generation of it would not be built only in San Francisco or London — it would also be built where the most demanding institutional buyers actually live.</p>
+        <p data-en="We build for governments, hospitals, ministries, and banks worldwide. The TEOS stack is the result: a coherent set of production systems, each addressing one well-defined institutional need, each engineered to run inside the customer's perimeter — and stronger when run together." data-ar="نبني للحكومات والمستشفيات والوزارات والبنوك حول العالم. منصة TEOS هي النتيجة: مجموعة متماسكة من الأنظمة الجاهزة للإنتاج.">We build for governments, hospitals, ministries, and banks worldwide. The TEOS stack is the result: a coherent set of production systems, each addressing one well-defined institutional need, each engineered to run inside the customer's perimeter — and stronger when run together.</p>
       </div>
       <div>
         <div class="company-facts">
@@ -280,59 +1171,77 @@
           <div class="fact-row"><span class="fact-key" data-en="Dev division" data-ar="قسم التطوير">Dev division</span><span class="fact-value"><em>2020</em></span></div>
           <div class="fact-row"><span class="fact-key" data-en="Headquarters" data-ar="المقر الرئيسي">Headquarters</span><span class="fact-value">Alexandria, EG</span></div>
           <div class="fact-row"><span class="fact-key" data-en="Partner status" data-ar="حالة الشراكة">Partner status</span><span class="fact-value"><em>CPN Member</em></span></div>
-          <div class="fact-row"><span class="fact-key" data-en="Repositories" data-ar="المستودعات">Repositories</span><span class="fact-value"><em>81</em></span></div>
-          <div class="fact-row"><span class="fact-key" data-en="Live products" data-ar="منتجات مباشرة">Live products</span><span class="fact-value"><em>04</em></span></div>
+          
+          
           <div class="fact-row"><span class="fact-key" data-en="Languages" data-ar="اللغات">Languages</span><span class="fact-value">EN · AR · ID</span></div>
-          <div class="fact-row"><span class="fact-key" data-en="Reach" data-ar="النطاق">Reach</span><span class="fact-value" data-en="MENA &amp; Africa" data-ar="الشرق الأوسط وأفريقيا">MENA & Africa</span></div>
+          
         </div>
       </div>
     </div>
+
     <div style="margin-top:5rem;">
-      <div class="section-label" data-en="Engineering · github.com/Elmahrosa · 81 repositories" data-ar="الهندسة · github.com/Elmahrosa · ٨١ مستودعاً">Engineering · github.com/Elmahrosa · 81 repositories</div>
+      <div class="section-label" data-en="Engineering · github.com/Elmahrosa" data-ar="الهندسة · github.com/Elmahrosa">Engineering · github.com/Elmahrosa</div>
+      <p style="font-size:0.95rem;color:var(--text-dim);max-width:640px;line-height:1.7;margin:0.5rem 0 0;" data-en="Selected engineering work from the Elmahrosa organization. Repository visibility and availability may change; contact us for institutional or technical access." data-ar="نماذج مختارة من العمل الهندسي ضمن منظمة Elmahrosa. قد تتغير إتاحة المستودعات ودرجة ظهورها؛ تواصل معنا لطلبات الوصول المؤسسي أو التقني.">Selected engineering work from the Elmahrosa organization. Repository visibility and availability may change; contact us for institutional or technical access.</p>
       <div class="repos-grid">
-        <a href="https://github.com/Elmahrosa/Teos-AI-Engine" class="repo-card" target="_blank"><div class="repo-name">Teos-AI-Engine <span class="repo-badge badge-public">public</span></div><div class="repo-desc">AI-powered SaaS for high-impact social content on X, Facebook, Instagram, LinkedIn. Built for founders globally.</div><div class="repo-lang"><span class="ldot l-ts"></span>TypeScript · ⭐ 3</div></a>
-        <a href="https://github.com/Elmahrosa/UnityCare-Platform" class="repo-card" target="_blank"><div class="repo-name">UnityCare-Platform <span class="repo-badge badge-public">public</span></div><div class="repo-desc">Hospital Management + telemedicine + blockchain audit. Consolidated from 5 repos. Institutional deployment ready.</div><div class="repo-lang"><span class="ldot l-ts"></span>TypeScript · ⭐ 2</div></a>
-        <a href="https://github.com/Elmahrosa/teos-sentinel-stack" class="repo-card" target="_blank"><div class="repo-name">teos-sentinel-stack <span class="repo-badge badge-private">private</span></div><div class="repo-desc">Consolidated security monorepo: shield, risk-engine, civic-mixer, ingestion, and activation layers.</div><div class="repo-lang"><span class="ldot l-html"></span>HTML</div></a>
-        <a href="https://github.com/Elmahrosa/teos-sovereign-security-stack" class="repo-card" target="_blank"><div class="repo-name">teos-sovereign-security-stack <span class="repo-badge badge-public">public</span></div><div class="repo-desc">Root orchestration hub for the TEOS Sovereign Security Mesh — 9 modular layers.</div><div class="repo-lang"><span class="ldot l-ps"></span>PowerShell · ⭐ 1</div></a>
-        <a href="https://github.com/Elmahrosa/agent-code-risk-mcp" class="repo-card" target="_blank"><div class="repo-name">agent-code-risk-mcp <span class="repo-badge badge-public">public</span></div><div class="repo-desc">Deterministic MCP server: execution-time code risk gating for autonomous AI agents. ALLOW / WARN / BLOCK.</div><div class="repo-lang"><span class="ldot l-ts"></span>TypeScript · ⭐ 2</div></a>
-        <a href="https://github.com/Elmahrosa/safe-ingestion-engine" class="repo-card" target="_blank"><div class="repo-name">safe-ingestion-engine <span class="repo-badge badge-public">public</span></div><div class="repo-desc">Ethical web ingestion API: robots.txt compliance, PII scrubbing, SSRF protection, YAML policy rules.</div><div class="repo-lang"><span class="ldot l-py"></span>Python · ⭐ 1</div></a>
-        <a href="https://github.com/Elmahrosa/teoslinker-bot" class="repo-card" target="_blank"><div class="repo-name">teoslinker-bot <span class="repo-badge badge-public">public</span></div><div class="repo-desc">On-chain risk monitoring + execution guard for autonomous AI agents. MCP-native. Telegram alerts.</div><div class="repo-lang"><span class="ldot l-js"></span>JavaScript · ⭐ 1</div></a>
-        <a href="https://github.com/Elmahrosa/UCH-Buyer-Kit" class="repo-card" target="_blank"><div class="repo-name">UCH-Buyer-Kit <span class="repo-badge badge-public">public</span></div><div class="repo-desc">Institutional procurement and due diligence kit for the Unity Care Hospital sovereign telehealth platform.</div><div class="repo-lang"><span class="ldot l-html"></span>HTML · ⭐ 1</div></a>
-        <a href="https://github.com/Elmahrosa/TEOS-Compliance-Kit" class="repo-card" target="_blank"><div class="repo-name">TEOS-Compliance-Kit <span class="repo-badge badge-public">public</span></div><div class="repo-desc">Policy and documentation structures for institutional audits, governance, sovereignty, and regulatory compliance.</div><div class="repo-lang"><span class="ldot l-py"></span>Python · ⭐ 1</div></a>
+        <a href="https://github.com/Elmahrosa" class="repo-card" target="_blank" rel="noopener noreferrer">
+          <div class="repo-name">Elmahrosa Engineering</div>
+          <div class="repo-desc">Visit the organization profile for public projects and current engineering updates. Private repositories are not exposed through this website.</div>
+          <div class="repo-lang">GitHub · Organization</div>
+        </a>
       </div>
     </div>
   </div>
 </section>
-<section id="contact">
+
+<!-- CONTACT -->
+<section id="contact" aria-labelledby="contact-heading">
   <div class="container">
     <div class="section-label" data-en="Get in touch" data-ar="تواصل معنا">Get in touch</div>
-    <h2 class="fade-in"><span data-en="Bring <em>sovereign AI</em> to any institution, anywhere." data-ar="أحضر <em>الذكاء الاصطناعي السيادي</em> إلى أي مؤسسة، في أي مكان.">Bring <em>sovereign AI</em> to any institution, anywhere.</span></h2>
-    <p style="color:var(--text-dim);font-size:1rem;margin-bottom:3rem;max-width:560px;" data-en="For partnership discussions, government engagements, enterprise pilots, investor conversations, or media inquiries — reach the founder directly." data-ar="لمناقشات الشراكة والتعاملات الحكومية والتجارب المؤسسية ومحادثات المستثمرين أو استفسارات الإعلام — تواصل مباشرة مع المؤسس.">For partnership discussions, government engagements, enterprise pilots, investor conversations, or media inquiries — reach the founder directly.</p>
+    <h2 id="contact-heading" class="fade-in">
+      <span data-en="Bring <em>frontier AI</em> to your institution." data-ar="أحضر <em>الذكاء الاصطناعي المتقدم</em> إلى مؤسستك.">Bring <em>frontier AI</em> to your institution.</span>
+    </h2>
+    <p style="color:var(--text-dim);font-size:1rem;margin-bottom:3rem;max-width:560px;" data-en="For partnership discussions, government engagements, enterprise pilots, or media inquiries — reach the founder directly." data-ar="لمناقشات الشراكة أو التعاملات الحكومية أو التجارب المؤسسية أو الاستفسارات الإعلامية — تواصل مع المؤسس مباشرة.">For partnership discussions, government engagements, enterprise pilots, or media inquiries — reach the founder directly.</p>
     <div class="contact-grid">
-      <div class="contact-item fade-in"><div class="contact-label" data-en="Direct email" data-ar="البريد المباشر">Direct email</div><a href="mailto:ayman@elmahrosa.org" class="contact-link">ayman@elmahrosa.org ↗</a></div>
-      <div class="contact-item fade-in"><div class="contact-label" data-en="LinkedIn" data-ar="لينكد إن">LinkedIn</div><a href="https://linkedin.com/in/aymanseif" class="contact-link" target="_blank">linkedin.com/in/aymanseif ↗</a></div>
-      <div class="contact-item fade-in"><div class="contact-label" data-en="Community" data-ar="المجتمع">Community</div><a href="https://t.me/Elmahrosapi" class="contact-link" target="_blank">t.me/Elmahrosapi ↗</a></div>
-      <div class="contact-item fade-in"><div class="contact-label" data-en="Engineering" data-ar="الهندسة">Engineering</div><a href="https://github.com/Elmahrosa" class="contact-link" target="_blank">github.com/Elmahrosa ↗</a></div>
+      <div class="contact-item fade-in">
+        <div class="contact-label" data-en="Direct email" data-ar="البريد المباشر">Direct email</div>
+        <a href="mailto:ayman@teosegypt.com" class="contact-link">ayman@teosegypt.com ↗</a>
+      </div>
+      <div class="contact-item fade-in fade-in-delay-1">
+        <div class="contact-label" data-en="LinkedIn" data-ar="لينكدإن">LinkedIn</div>
+        <a href="https://linkedin.com/in/aymanseif" class="contact-link" target="_blank" rel="noopener">linkedin.com/in/aymanseif ↗</a>
+      </div>
+      <div class="contact-item fade-in fade-in-delay-2">
+        <div class="contact-label" data-en="Community" data-ar="المجتمع">Community</div>
+        <a href="https://t.me/Elmahrosapi" class="contact-link" target="_blank" rel="noopener">t.me/Elmahrosapi ↗</a>
+      </div>
+      <div class="contact-item fade-in fade-in-delay-3">
+        <div class="contact-label" data-en="Engineering" data-ar="الهندسة">Engineering</div>
+        <a href="https://github.com/Elmahrosa" class="contact-link" target="_blank" rel="noopener">github.com/Elmahrosa ↗</a>
+      </div>
     </div>
   </div>
 </section>
-<footer>
+
+</main>
+
+<footer role="contentinfo">
   <div class="container">
     <div class="footer-grid">
       <div class="footer-brand">
-        <div class="footer-brand-row">
-          <svg width="28" height="28" viewBox="-52 -52 104 104" xmlns="http://www.w3.org/2000/svg"><circle cx="0" cy="0" r="48" fill="none" stroke="#D4A841" stroke-width="1.5"/><line x1="-22" y1="22" x2="-22" y2="-18" stroke="#D4A841" stroke-width="3.5" stroke-linecap="square"/><line x1="22" y1="22" x2="22" y2="-18" stroke="#D4A841" stroke-width="3.5" stroke-linecap="square"/><line x1="-22" y1="-18" x2="0" y2="6" stroke="#D4A841" stroke-width="3.5" stroke-linecap="square"/><line x1="22" y1="-18" x2="0" y2="6" stroke="#D4A841" stroke-width="3.5" stroke-linecap="square"/><circle cx="0" cy="-26" r="3.5" fill="#D4A841"/><line x1="-28" y1="28" x2="28" y2="28" stroke="#D4A841" stroke-width="1.5"/></svg>
-          <span style="font-family:var(--serif);font-size:1rem;font-weight:500;">Elmahrosa <em style="font-style:italic;color:var(--gold);font-weight:300;">International</em></span>
+        <div style="display:flex;align-items:baseline;gap:0.35rem;">
+          <span style="font-family:var(--serif);font-size:1.4rem;font-weight:600;color:var(--teal);">E</span>
+          <span style="font-family:var(--serif);font-size:1rem;font-weight:400;">Elmahrosa <em style="font-style:italic;color:var(--text-dim);">International</em></span>
         </div>
-        <p data-en="Sovereign AI infrastructure for the world. Built in Alexandria. Founded 2007 · Dev 2020." data-ar="بنية تحتية سيادية للذكاء الاصطناعي للعالم. مبني في الإسكندرية. تأسس ٢٠٠٧ · التطوير ٢٠٢٠.">Sovereign AI infrastructure for the world. Built in Alexandria. Founded 2007 · Dev 2020.</p>
+        <p data-en="Sovereign AI infrastructure for institutions worldwide. Built in Alexandria. Founded 2007 · Dev division active since 2020. Registered Member · Claude Partner Network." data-ar="بنية تحتية للذكاء الاصطناعي السيادي للمؤسسات حول العالم. مبنية في الإسكندرية. عضو شبكة شركاء كلود.">Sovereign AI infrastructure for institutions worldwide. Built in Alexandria. Founded 2007 · Dev division active since 2020. Registered Member · Claude Partner Network.</p>
       </div>
       <div class="footer-col">
-        <h5 data-en="The Stack" data-ar="الحزمة">The Stack</h5>
+        <h5 data-en="The Stack" data-ar="المنصة">The Stack</h5>
         <ul>
-          <li><a href="https://sentinel.teosegypt.com" target="_blank">Sentinel Shield</a></li>
-          <li><a href="#products">TEOS AI Engine</a></li>
-          <li><a href="#products">UCH Sovereign Core</a></li>
-          <li><a href="#products">TEOS Comply-Crawl</a></li>
+          <li><a href="https://sentinel.teosegypt.com" target="_blank" rel="noopener">Sentinel Shield</a></li>
+          <li><a href="#products" data-en="TEOS AI Engine" data-ar="محرك الذكاء TEOS">TEOS AI Engine</a></li>
+          <li><a href="#products" data-en="UCH Sovereign Core" data-ar="النواة السيادية UCH">UCH Sovereign Core</a></li>
+          <li><a href="#products" data-en="TEOS Comply-Crawl" data-ar="TEOS كومبلاي-كرول">TEOS Comply-Crawl</a></li>
+          <li><a href="https://www.producthunt.com/posts/teos-sovereign-sentinel" target="_blank" rel="noopener" data-en="Product Hunt" data-ar="برودكت هانت">Product Hunt ↗</a></li>
         </ul>
       </div>
       <div class="footer-col">
@@ -341,22 +1250,32 @@
           <li><a href="#about" data-en="About" data-ar="عن الشركة">About</a></li>
           <li><a href="#approach" data-en="Approach" data-ar="المنهجية">Approach</a></li>
           <li><a href="#partner" data-en="Partners" data-ar="الشركاء">Partners</a></li>
+          <li><a href="#approach" data-en="Trust Center" data-ar="مركز الثقة">Trust Center</a></li>
+          <li><a href="#approach" data-en="Security Advisory" data-ar="النشرة الأمنية">Security Advisory</a></li>
           <li><a href="#contact" data-en="Contact" data-ar="تواصل">Contact</a></li>
-          <li><a href="/trust" data-en="Trust Center" data-ar="مركز الثقة">Trust Center</a></li>
-          <li><a href="/security-advisory" data-en="Security Advisory" data-ar="النشرة الأمنية">Security Advisory</a></li>
         </ul>
       </div>
       <div class="footer-col">
         <h5 data-en="Office" data-ar="المكتب">Office</h5>
-        <address>1st Floor<br/>Kamarayet Roushdy Building<br/>Alexandria 21529<br/><span data-en="Arab Republic of Egypt" data-ar="جمهورية مصر العربية">Arab Republic of Egypt</span></address>
+        <address>
+          1st Floor<br />
+          Kamarayet Roushdy Building<br />
+          Alexandria Governorate 21529<br />
+          <span data-en="Arab Republic of Egypt" data-ar="جمهورية مصر العربية">Arab Republic of Egypt</span>
+        </address>
       </div>
     </div>
     <div class="footer-bottom">
       <span data-en="© 2026 Elmahrosa International · All rights reserved" data-ar="© ٢٠٢٦ المحروسة الدولية · جميع الحقوق محفوظة">© 2026 Elmahrosa International · All rights reserved</span>
-      <span data-en="Powered by Claude · Anthropic Partner Network" data-ar="مدعوم بكلود · شبكة شركاء أنثروبيك">Powered by Claude · Anthropic Partner Network</span>
+      <div class="footer-links">
+        <a href="#approach" data-en="Trust Center" data-ar="مركز الثقة">Trust Center</a>
+        <a href="#approach" data-en="Security Advisory" data-ar="النشرة الأمنية">Security Advisory</a>
+        <span data-en="Registered Member · Claude Partner Network" data-ar="عضو مسجل · شبكة شركاء Claude">Registered Member · Claude Partner Network</span>
+      </div>
     </div>
   </div>
 </footer>
+
 <script>
   function setLang(lang) {
     document.body.classList.remove('en','ar');
@@ -366,14 +1285,60 @@
     document.getElementById('btn-en').classList.toggle('active', lang === 'en');
     document.getElementById('btn-ar').classList.toggle('active', lang === 'ar');
     document.querySelectorAll('[data-en]').forEach(el => {
-      const txt = el.getAttribute('data-' + lang);
-      if (txt) el.innerHTML = txt;
+      const text = el.getAttribute('data-' + lang);
+      if (text !== null) el.innerHTML = text;
     });
+    try { localStorage.setItem('elmahrosa.lang', lang); } catch(_) {}
   }
-  const obs = new IntersectionObserver(entries => {
-    entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
-  }, { threshold: 0.1 });
-  document.querySelectorAll('.fade-in').forEach(el => obs.observe(el));
+
+  const mobileBtn = document.getElementById('mobileMenuBtn');
+  const mobileMenu = document.getElementById('mobileMenu');
+  mobileBtn.addEventListener('click', () => {
+    const isOpen = mobileMenu.classList.toggle('open');
+    mobileBtn.classList.toggle('open', isOpen);
+    mobileBtn.setAttribute('aria-expanded', String(isOpen));
+  });
+  mobileMenu.querySelectorAll('a').forEach(a => {
+    a.addEventListener('click', () => {
+      mobileMenu.classList.remove('open');
+      mobileBtn.classList.remove('open');
+      mobileBtn.setAttribute('aria-expanded', 'false');
+    });
+  });
+
+  if ('IntersectionObserver' in window) {
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.1 });
+    document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+  } else {
+    document.querySelectorAll('.fade-in').forEach(el => el.classList.add('visible'));
+  }
+
+  document.querySelectorAll('a[href^="#"]').forEach(a => {
+    a.addEventListener('click', e => {
+      const href = a.getAttribute('href');
+      if (href === '#') return;
+      const target = document.querySelector(href);
+      if (target) {
+        e.preventDefault();
+        const offset = target.getBoundingClientRect().top + window.scrollY - 112;
+        window.scrollTo({ top: offset, behavior: 'smooth' });
+      }
+    });
+  });
+
+  try {
+    const saved = localStorage.getItem('elmahrosa.lang');
+    if (saved === 'ar' || saved === 'en') setLang(saved);
+    else if ((navigator.language || '').toLowerCase().startsWith('ar')) setLang('ar');
+  } catch(_) {}
 </script>
+
 </body>
 </html>
