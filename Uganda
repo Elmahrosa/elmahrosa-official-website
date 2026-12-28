@@ -160,7 +160,7 @@
   </nav>
   <div class="container">
     <div class="card">
-      <p class="tagline" style="text-align:center;">Elmahrosa International · Claude Partner Network (CPN) Registered Member</p>
+      <p class="tagline" style="text-align:center;">Elmahrosa International · Built with Claude</p>
       <h1>Government Security Scan Portal</h1>
       <p class="subtitle">Paste code, a GitHub URL, or a Solidity/Solana contract below. TEOS Sentinel scans it against 103 rules and returns a verdict within seconds.</p>
 
